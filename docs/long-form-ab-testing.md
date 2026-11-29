@@ -14,3 +14,10 @@ Fallback is a manual swap: variant 1 for the first 48 hours, then variant 2 via 
 ## Rules
 - Non-explicit; text is "Erectile dysfunction" plus a hook of 2-4 words; no drug brands; no cure claims.
 - One focal character with a clear expression, big outlined text, yellow/red accents, brand purple.
+
+## Test log
+### Video #1: Erectile Dysfunction: Every Treatment Explained (In Order)
+- Variant A3 (illustrated, "Step 1 isn't a pill"): thumbs/long-demo-A3.jpg. Set automatically at upload.
+- Variant AI (vidIQ-generated, same hook): https://ai-thumbnails.s3.amazonaws.com/editor/db25c0bf-41d6-4b40-b4b8-4b5f11a0e598/0f9da99e-531f-4c02-b7cd-bcb70385471a.png (vidIQ library imageId 66f65a37-86f0-4970-a05e-03a400312bc2). The link may expire, so save the file when starting the test. Not yet reviewed by Claude (the shell cannot download it).
+- Test: start "Test & compare" in YouTube Studio once the full video is public. It cannot run on the private preview video (needs real impressions).
+- Result: pending.
