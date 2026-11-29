@@ -1,7 +1,7 @@
 {
  "name": "diik-stage1-walking",
  "duration": 30.1,
- "audioDir": "v3",
+ "audioDir": "diik-stage1-walking",
  "clips": [
   {
    "file": "hook.mp3",
@@ -45,7 +45,7 @@
     "erectile",
     132,
     "y",
-    1.0
+    1
    ],
    [
     "dysfunction?",
@@ -83,7 +83,7 @@
    ]
   ],
   "mv": "flow",
-  "vd": 1.0,
+  "vd": 1,
   "brk": 99,
   "s": [
    [

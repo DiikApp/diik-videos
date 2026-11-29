@@ -1,0 +1,61 @@
+# Diik daily video runbook
+
+Goal: every run makes **3 new videos**, publishes them to this public repo, and queues each on **4 Buffer channels** (Instagram, YouTube, X, TikTok). Nobody is available to approve anything: decide, act, log. Never stop to ask. If a step fails, log it in STATUS.md, skip what cannot be done, and finish what can.
+
+Product: Diik.app, a discreet, evidence-led men's sexual health app (six stages: 1 lifestyle, 2 nutrition & supplements, 3 mind & relationship, 4 testing, 5 medical treatments, 6 procedures; plus 1:1 coach calls). Brand purple #6a3591, yellow accent. Audience: men with erectile difficulties. The goal is attention-grabbing, slightly provocative hooks that drive comments, but always honest.
+
+## Hard content rules
+- The hook scene must SAY and SHOW the words "erectile dysfunction" (narration text and the on-screen `h` lines).
+- Evidence-led: every number must come from a source you opened this run (WebSearch/WebFetch). Name the source type on screen (`foot`): study, size, and design ("Observational: a link, not proof", "Small trial of 24 men"). Say "linked to", never "causes", unless a trial shows it. No invented statistics, no rounding up.
+- Never give dosing, never name prescription drug brands, never promise cures, never tell people to stop medication. Action scene should point to practical, safe steps or "ask your doctor". Captions end with "General information, not medical advice."
+- Tasteful, non-explicit. No graphic anatomy or sexual detail. No images of people.
+- Do not claim Diik treats or cures anything. Soft CTA only: "diik.app".
+
+## Run procedure
+1. **Setup**: `mcp__claude-code-remote__add_repo` owner DiikApp, repo diik-videos, access push. Run the clone command it returns (into the working directory), then `register_repo_root`. `cd diik-videos && bash tools/setup.sh` (downloads the music, checks chrome/ffmpeg/fonts). If music fails, the render is voice only: note it.
+2. **State check**: read STATUS.md tail and topics.json. Pick the first 3 topics with status "todo". If a topic's audio folder `audio/<id>/` already has all 5 mp3 files, reuse it (do NOT pay for narration twice). Check Buffer for existing posts for that video URL before posting (list_posts, status scheduled, look for `<id>.mp4`): never double-post.
+3. **Queue depth guard**: with Buffer list_posts (get the organization id from get_account), if one channel already has more than 21 scheduled posts, make no new videos this run and log it.
+4. **ElevenLabs credit check**: `account_get_usage`. Per video ~350-450 characters. Remaining = character_limit - character_count. If remaining < 1,800, make only as many videos as fit; if remaining < 500 make none. Whenever remaining < 6,000, put "ELEVENLABS LOW: <n> characters left, resets <date>" at the top of the final message and in STATUS.md, and send PushNotification if available.
+5. **For each topic**:
+   a. Research: WebSearch (and WebFetch the study page) for the `check` items. Pick one headline stat with a clear source. Note source URL and caveat.
+   b. Write `scripts/<id>.json` (copy `scripts/_template.json`). Narration: five scenes, Julia reads it, about 25-31 s total, 350-450 characters:
+      - hook (about 4-5 s): question containing "erectile dysfunction" + a teaser line.
+      - mech (4-6 s): one plain-language why-it-works sentence.
+      - stat (6-9 s): the sourced headline number, study name/size, honest caveat.
+      - action (5-6 s): 3 short practical steps.
+      - cta (4-5 s): a comment-driving question (+ "Tell me below.").
+      Write numbers as words that read naturally ("41 percent"). Avoid abbreviations Julia may mispronounce; write "E D" only if "ED" misreads (it reads fine as "ED" usually).
+   c. Narration audio (costs credits; once per clip, never retry-generate): for each scene call `mcp__ElevenLabs__creative_generate_speech` with flow_id `IS4WG48tUntALko7ZF8Z`, voice_id `Bsa1HP3wF8JGRzGouFEa` (Julia), model_id `eleven_v4`, generations_count 1, prompt = scene text. Wait for completion with `creative_get_flow_run_status` (flow_id + session_ids). Then `creative_get_flow_node` (node_id from the generate result) to get the newest generation_id, then `creative_get_generations` (flow_id, generation_ids) to get `full_res_url`. `curl -sSL -o audio/<id>/<scene>.mp3 "<full_res_url>"` (host elevenlabsusercontent.com is on the allowlist). Scenes are named hook, mech, stat, action, cta. Verify each file with ffprobe (duration 3-10 s). Signed URLs expire in about 2 hours: download right away.
+   d. `node tools/build.js scripts/<id>.json` (measures clips, resolves narration-synced timings, writes render/configs/<id>.json).
+   e. Layout check (cheap): `PREVIEW=2,7,13,20,26 node render/render.js render/configs/<id>.json` then `tools/contact.sh <id>` then Read the /tmp/contact_<id>.jpg image. Fix any text that wraps badly, overlaps, runs off screen, or shows an overlong number. Re-run build and preview until clean (max 3 passes). Choose preview times inside each scene (the build output prints scene lengths; pick a late time in each scene).
+   f. Full render (about 1 minute): `node render/render.js render/configs/<id>.json` -> videos/<id>.mp4. Verify with ffprobe: 1080x1920, duration 25-33 s, audio stream present. Then `rm -rf /tmp/frames_<id>`.
+6. **Publish**: `git add -A && git commit -m "Add <ids>" && git push origin main` (end the commit message with the attribution lines from the session's system reminder). Then for each mp4 poll `curl -sI https://raw.githubusercontent.com/DiikApp/diik-videos/main/videos/<id>.mp4` until HTTP 200 (retry for up to 2 minutes).
+7. **Queue in Buffer** (organization from get_account; timezone Europe/London): for each video, 4 `create_post` calls, schedulingType `automatic`, mode `addToQueue` (default), assets `[{video:{url:<raw url>}}]`:
+   - Instagram 6b0ac39e8541f09ecbd24aba: metadata.instagram {type "reel", shouldShareToFeed true}. Text: caption below, with hashtags.
+   - YouTube 6b0afd1d8541f09ecbd533e5: metadata.youtube {type "short", title (hook question, <= 90 chars), categoryId "27"}. Text: 1-3 sentences, no hashtags.
+   - X 6b0afcde8541f09ecbd52b69: text only <= 280 chars (the video asset is attached too). No hashtags.
+   - TikTok 6b0b660c8541f09ecbdb8f6d: metadata.tiktok {title: hook question}. Text: short caption + 3 hashtags.
+   Then confirm with `list_posts` (status scheduled, channel ids, dueAt) that all 12 are in. If a post lands as draft, fix it with `edit_post` mode addToQueue, saveToDraft false. If a create call errors, retry once, then log it.
+   Caption template (Instagram): `<hook question> <teaser>\n\n<one-line sourced finding + study size/design>. <caveat>. <short action>\n\n<comment question>\n\nDiscreet, evidence-led guidance: diik.app\nGeneral information, not medical advice.\n\n#erectiledysfunction #menshealth #<topic> #<topic2>`. See docs/caption-examples.md.
+8. **Finish**: set each topic's status to "queued" in topics.json, append a block to STATUS.md (date, 3 video ids, sources used, ElevenLabs characters remaining, any problems, queue depth), commit and push. If fewer than 6 topics remain "todo", append 6 new topics to topics.json following the stage order (see _readme there). Final message: 3-5 lines: videos made, ElevenLabs characters left, any problems. Put warnings first.
+
+## Scene layout cheat sheet (1080x1920, text area x 70-1010)
+- Line format `[text, fontSize, colour, say-phrase, marginTop?]`. Colours: i (ink/white), y (yellow), l (lilac), s (soft grey). Use `§` inside a string to make the part after it yellow.
+- Approx. max characters per line: font 132 -> 14, 100 -> 18, 84 -> 22, 64 -> 28, 60 -> 30, 50 -> 36. Break long text into several lines (one array entry per line).
+- A *say-phrase* is a snippet of that scene's narration; the line appears when the narrator reaches that point. It must appear verbatim (case-insensitive) in that scene's narration text, otherwise the build fails.
+- Hook (scene h): 3-4 lines, `ht` 660 top. The words "erectile" and "dysfunction?" in yellow at 132.
+- Mech (scene m): 2 big lines (100) + one soft sentence (50). `mv` picks the visual: bars (columns shrinking), flow (dots in a vessel), rings (pulses), bubbles (rising dots), arteries (heart vs penile artery, only for the heart topic). Set `vd` (say-phrase when the visual starts), `brk` 99 (no break).
+- Stat (scene s): 2-3 intro lines (64), then a number `n` (e.g. [41], or a range [10,15]) with `suf` ("%", "x"), `dec` (0 or 1), `nfs` 300 (use 190 for ranges like 10-15 so it fits), `nd` say-phrase for when it counts up, `sa` lines below, optional comparison bars `sb` [[label, relative length 0-1, "l"|"y"]] with `bd` (when bars grow), `foot` source/design line with `fd`.
+  Keep the number short (<= 3 digits plus suffix). Big counts (22,086 men) go in the intro lines or footnote, not in the number.
+- Action (scene a): headline (100) + 3 pill items `p` [[label, say-phrase], ...] (max 3, label <= 18 chars).
+- CTA (scene c): comment-driving question (2 lines at 100) + lilac line (76) "Tell me below."; the diik.app button and the stage label are automatic (`stageLabel` text: "Stage N of 6: <name>"; stage names: 1 "discreet, evidence-led guidance", 2 "nutrition and supplements", 3 "mind and relationship", 4 "get tested properly", 5 "medical treatments", 6 "final options").
+
+## Design system (do not change)
+Ground #1D1523, lilac #D4A7FC, yellow #FFD23F, ink #F7F3FC, brand button #6a3591, Inter 500, moon logo + "Diik" top-left, drifting radial glow. Music: audio/music.mp3 at 9% volume under the voice.
+
+## Reliability notes
+- Fresh sessions have no state: everything needed is in this repo. If music cannot be fetched, render without it.
+- Never regenerate narration that already exists in audio/<id>/.
+- Keep tool output small (usage matters): do not print big JSON, do not read more than one contact sheet per pass.
+- Do not edit existing videos in videos/ or posts already queued unless fixing an error.
+- Buffer rate limits are shared; batch calls but do not loop-retry.

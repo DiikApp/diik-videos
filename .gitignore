@@ -1,0 +1,4 @@
+frames/
+node_modules/
+audio/music.mp3
+*.tmp

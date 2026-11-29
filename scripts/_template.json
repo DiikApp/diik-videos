@@ -1,0 +1,13 @@
+{"name":"diik-stageN-slug","stageLabel":"Stage 1 of 6: discreet, evidence-led guidance",
+"narration":{"hook":"Can walking help erectile dysfunction? Research says it's linked.","mech":"Erections run on blood flow. Exercise helps keep your blood vessels healthy.","stat":"Harvard study: 30 minutes of walking a day was linked to a 41 percent lower risk of ED.","action":"Start small. Walk daily. Take the stairs. Build up slowly.","cta":"How many steps did you do today? Tell me below."},
+"C":{"ht":660,"h":[["Can walking help",84,"i","Can walking help"],["erectile",132,"y","erectile"],["dysfunction?",132,"y","dysfunction"],["Research says it’s linked.",60,"l","Research says",44]],
+"m":[["Erections run",100,"i","Erections run"],["on blood flow",100,"l","on blood"],["Exercise helps keep your blood vessels healthy.",50,"s","Exercise helps",36]],
+"mv":"flow","vd":"Erections run","brk":99,
+"s":[["Harvard study:",64,"l","Harvard"],["30 minutes of walking a day",64,"i","30 minutes"],["was linked to a",64,"i","was linked"]],
+"n":[41],"dec":0,"suf":"%","nfs":300,"nd":"41 percent",
+"sa":[["lower risk of ED",64,"l","lower risk"]],
+"sb":[["Less active",1,"l"],["Walking 30 min a day",0.59,"y"]],"bd":"lower risk",
+"foot":"Harvard study of 22,086 men over 14 years. Observational: a link, not proof.","fd":"lower risk",
+"a":[["Start small.",100,"i","Start small"]],"p":[["Walk daily","Walk daily"],["Take the stairs","Take the stairs"],["Build up slowly","Build up slowly"]],
+"c":[["How many steps",100,"i","How many"],["did you do today?",100,"i","did you"],["Tell me below.",76,"l","Tell me",50]],
+"bd2":"Tell me","fd2":"Tell me"}}

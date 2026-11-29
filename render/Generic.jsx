@@ -56,7 +56,7 @@ return (
 <div style={{ position: 'absolute', left: 70, top: 900, width: 800, height: 600 }}>{C.p.map((p, i) => { const k = eo((t - b[3] - p[1]) / 0.45); return <div key={i} style={{ position: 'absolute', left: 0, top: i * 150, width: 800, height: 112, borderRadius: 56, background: 'rgba(212,167,252,0.15)', display: 'flex', alignItems: 'center', paddingLeft: 40, gap: 28, fontSize: 56, fontWeight: 500, color: ink, opacity: k, transform: 'scale(' + (0.9 + 0.1 * k) + ')' }}><div style={{ width: 28, height: 28, borderRadius: 14, background: yellow }} />{p[0]}</div>; })}</div></div>
 <div style={S(4)}><div style={{ position: 'absolute', left: 70, top: 560, width: 940 }}>{LN(4, C.c)}</div>
 <div style={{ position: 'absolute', left: 70, top: 1150, width: 560, height: 140, borderRadius: 70, background: '#6a3591', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 66, fontWeight: 500, color: ink, opacity: bk, transform: 'scale(' + (pulse * (0.92 + 0.08 * bk)) + ')' }}>diik.app</div>
-<div style={{ position: 'absolute', left: 70, top: 1360, width: 940 }}><div style={R(4, C.fd2, 38, 'rgba(247,243,252,0.72)')}>Stage 1 of 6: discreet, evidence-led guidance</div></div>
+<div style={{ position: 'absolute', left: 70, top: 1360, width: 940 }}><div style={R(4, C.fd2, 38, 'rgba(247,243,252,0.72)')}>{C.stage || 'Stage 1 of 6: discreet, evidence-led guidance'}</div></div>
 </div>
 </div>
 );

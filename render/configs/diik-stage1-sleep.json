@@ -1,7 +1,7 @@
 {
  "name": "diik-stage1-sleep",
  "duration": 27.8,
- "audioDir": ".",
+ "audioDir": "diik-stage1-sleep",
  "clips": [
   {
    "file": "hook.mp3",
@@ -45,7 +45,7 @@
     "erectile",
     132,
     "y",
-    1.0
+    1
    ],
    [
     "dysfunction?",
@@ -120,9 +120,9 @@
     "y"
    ]
   ],
-  "bd": 4.0,
+  "bd": 4,
   "foot": "Small study: 10 healthy young men on under 5 hours of sleep a night.",
-  "fd": 5.0,
+  "fd": 5,
   "a": [
    [
     "Before ED pills,",
@@ -144,7 +144,7 @@
    ],
    [
     "Movement",
-    3.0
+    3
    ],
    [
     "Alcohol",

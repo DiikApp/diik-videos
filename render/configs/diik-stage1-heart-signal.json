@@ -1,7 +1,7 @@
 {
  "name": "diik-stage1-heart-signal",
  "duration": 27.5,
- "audioDir": "v6",
+ "audioDir": "diik-stage1-heart-signal",
  "clips": [
   {
    "file": "hook.mp3",
@@ -117,7 +117,7 @@
   "sb": [],
   "bd": 5,
   "foot": "A warning sign, not a diagnosis.",
-  "fd": 5.0,
+  "fd": 5,
   "a": [
    [
     "If it keeps happening,",
@@ -139,11 +139,11 @@
    ],
    [
     "Cholesterol",
-    4.0
+    4
    ],
    [
     "Blood sugar",
-    5.0
+    5
    ]
   ],
   "c": [

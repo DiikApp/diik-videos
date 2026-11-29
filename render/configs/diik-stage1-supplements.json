@@ -1,7 +1,7 @@
 {
  "name": "diik-stage1-supplements",
  "duration": 29.55,
- "audioDir": "v2",
+ "audioDir": "diik-stage1-supplements",
  "clips": [
   {
    "file": "hook.mp3",
@@ -21,7 +21,7 @@
   },
   {
    "file": "cta.mp3",
-   "at": 25.0
+   "at": 25
   }
  ],
  "C": {
@@ -57,7 +57,7 @@
     "Sleeping badly?",
     66,
     "l",
-    3.0,
+    3,
     44
    ],
    [
@@ -95,7 +95,7 @@
     "a week of short sleep",
     64,
     "i",
-    2.0
+    2
    ],
    [
     "cut testosterone by",
@@ -175,7 +175,7 @@
     50
    ]
   ],
-  "bd2": 3.0,
+  "bd2": 3,
   "fd2": 3.8
  }
 }

@@ -1,7 +1,7 @@
 {
  "name": "diik-stage1-smoking-alcohol",
  "duration": 30.05,
- "audioDir": "v4",
+ "audioDir": "diik-stage1-smoking-alcohol",
  "clips": [
   {
    "file": "hook.mp3",
@@ -128,7 +128,7 @@
   ],
   "bd": 4.8,
   "foot": "Observational: a link, not proof.",
-  "fd": 6.0,
+  "fd": 6,
   "a": [
    [
     "Cut back",
@@ -174,7 +174,7 @@
     50
    ]
   ],
-  "bd2": 3.0,
+  "bd2": 3,
   "fd2": 3.6
  }
 }

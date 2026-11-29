@@ -1,7 +1,7 @@
 {
  "name": "diik-stage1-kegels",
  "duration": 29.2,
- "audioDir": "v5",
+ "audioDir": "diik-stage1-kegels",
  "clips": [
   {
    "file": "hook.mp3",
@@ -83,7 +83,7 @@
    ]
   ],
   "mv": "rings",
-  "vd": 1.0,
+  "vd": 1,
   "s": [
    [
     "Trial of 55 men with ED:",
@@ -127,7 +127,7 @@
   "p": [
    [
     "Ask a physio",
-    3.0
+    3
    ],
    [
     "Get guidance",
