@@ -6,7 +6,19 @@ const Pill = ({ x, y, r = 0, s = 1 }) => (<g transform={'translate(' + x + ',' +
   <path d='M-150 -90 L150 90 M150 -90 L-150 90' stroke='#FF4D4D' strokeWidth='22' strokeLinecap='round' /></g>);
 const Base = ({ children }) => (<div style={{ width: 1280, height: 720, position: 'relative', overflow: 'hidden', fontFamily: F, background: 'radial-gradient(circle at 900px 380px, #7B3FA6 0%, #3A1F52 45%, #1D1523 100%)' }}>{children}<div style={{ position: 'absolute', right: 34, bottom: 26, display: 'flex', alignItems: 'center', gap: 10, fontSize: 34, fontWeight: 500, color: ink }}><div style={{ width: 16, height: 16, borderRadius: 8, background: lilac }} />Diik</div></div>);
 const Txt = ({ x, y, size, color, w = 800, children, ls = -2 }) => (<div style={{ position: 'absolute', left: x, top: y, width: w, fontFamily: F, fontWeight: 800, fontSize: size, lineHeight: 0.95, color, letterSpacing: ls, textTransform: 'uppercase', whiteSpace: 'nowrap', textShadow: '0 6px 0 rgba(0,0,0,0.35)' }}>{children}</div>);
+const Base2 = ({ children }) => (<div style={{ width: 1280, height: 720, position: 'relative', overflow: 'hidden', fontFamily: F, background: 'radial-gradient(circle at 940px 400px, #C04DFF 0%, #6A22A8 38%, #25123A 100%)', filter: 'saturate(1.25) contrast(1.08)' }}>{children}<div style={{ position: 'absolute', right: 34, bottom: 26, display: 'flex', alignItems: 'center', gap: 10, fontSize: 34, fontWeight: 500, color: ink }}><div style={{ width: 16, height: 16, borderRadius: 8, background: lilac }} />Diik</div></div>);
 export default function Thumb({ v }) {
+  if (v === 'A2') return (<Base2>
+    <div style={{ position: 'absolute', left: 60, top: 56, background: '#FF3B3B', color: '#fff', fontFamily: F, fontWeight: 800, fontSize: 44, padding: '10px 26px', borderRadius: 12, textTransform: 'uppercase', letterSpacing: 1 }}>Erectile dysfunction</div>
+    <Txt x={56} y={150} size={250} color={yellow} w={800}>Step 1</Txt>
+    <Txt x={60} y={405} size={112} color='#fff' w={800}>isn't a pill</Txt>
+    <svg width='1280' height='720' viewBox='0 0 1280 720' style={{ position: 'absolute', left: 0, top: 0 }}>
+      <Person x={1085} y={905} s={2.05} t={0.4} phase={1} shirt='#4F7DA8' mood='other' arms={{ l: [-140, -40, -110, -120], r: [140, -40, 110, -120] }} {...SAM} />
+      <Pill x={1100} y={150} r={-14} s={0.85} />
+      
+    </svg>
+    <div style={{ position: 'absolute', left: 60, top: 570, background: yellow, color: ground, fontFamily: F, fontWeight: 800, fontSize: 42, padding: '12px 28px', borderRadius: 14, textTransform: 'uppercase' }}>Every treatment explained</div>
+  </Base2>);
   if (v === 'A') return (<Base>
     <Txt x={60} y={70} size={44} color={lilac} ls={2}>Erectile dysfunction</Txt>
     <Txt x={56} y={135} size={235} color={yellow} w={800}>Step 1</Txt>
