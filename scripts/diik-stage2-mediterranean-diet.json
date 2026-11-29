@@ -1,0 +1,166 @@
+{
+ "name": "diik-stage2-mediterranean-diet",
+ "stageLabel": "Stage 2 of 6: nutrition and supplements",
+ "narration": {
+  "hook": "Could your lifestyle be behind your erectile dysfunction? One trial says maybe.",
+  "mech": "Extra weight strains your blood vessels. Eating less and moving more may help them recover.",
+  "stat": "In a trial of 110 obese men, a diet and exercise plan helped 31 percent regain sexual function after two years. Only 5 percent did without it.",
+  "action": "Small steps. Eat a bit less. Move most days. Ask your doctor.",
+  "cta": "Which one change would you start? Tell me below."
+ },
+ "C": {
+  "h": [
+   [
+    "Could your lifestyle",
+    84,
+    "i",
+    "Could your lifestyle"
+   ],
+   [
+    "be behind your",
+    84,
+    "i",
+    "be behind"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "One trial says maybe.",
+    60,
+    "l",
+    "One trial",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Extra weight",
+    100,
+    "i",
+    "Extra weight"
+   ],
+   [
+    "strains vessels",
+    100,
+    "l",
+    "strains your"
+   ],
+   [
+    "Eating less and moving more",
+    50,
+    "s",
+    "Eating less",
+    36
+   ],
+   [
+    "may help them recover.",
+    50,
+    "s",
+    "may help"
+   ]
+  ],
+  "mv": "bars",
+  "vd": "Extra weight",
+  "s": [
+   [
+    "Trial of 110 obese men",
+    64,
+    "l",
+    "trial of 110"
+   ],
+   [
+    "diet and exercise helped",
+    64,
+    "i",
+    "diet and exercise"
+   ]
+  ],
+  "n": [
+   31
+  ],
+  "suf": "%",
+  "nd": "31 percent",
+  "sa": [
+   [
+    "regained sexual function",
+    64,
+    "l",
+    "regain sexual"
+   ]
+  ],
+  "sb": [
+   [
+    "Usual advice",
+    0.16,
+    "l"
+   ],
+   [
+    "Diet + exercise plan",
+    1,
+    "y"
+   ]
+  ],
+  "bd": "Only 5 percent",
+  "foot": "Randomized trial, 110 obese men: 17 of 55 vs 3 of 55. One trial, not proof.",
+  "fd": "Only 5 percent",
+  "a": [
+   [
+    "Small steps.",
+    100,
+    "i",
+    "Small steps"
+   ]
+  ],
+  "p": [
+   [
+    "Eat a bit less",
+    "Eat a bit less"
+   ],
+   [
+    "Move most days",
+    "Move most days"
+   ],
+   [
+    "Ask your doctor",
+    "Ask your doctor"
+   ]
+  ],
+  "c": [
+   [
+    "Which one change",
+    100,
+    "i",
+    "Which one"
+   ],
+   [
+    "would you start?",
+    100,
+    "i",
+    "would you"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "ht": 660,
+  "brk": 99,
+  "dec": 0,
+  "nfs": 300,
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}

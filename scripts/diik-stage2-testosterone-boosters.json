@@ -1,0 +1,160 @@
+{
+ "name": "diik-stage2-testosterone-boosters",
+ "stageLabel": "Stage 2 of 6: nutrition and supplements",
+ "narration": {
+  "hook": "Testosterone boosters for erectile dysfunction? Check the evidence.",
+  "mech": "Supplements are not regulated like medicines. So claims can run ahead of the science.",
+  "stat": "Researchers reviewed 50 products. 90 percent claimed to boost testosterone, but only 24.8 percent of those had data to back it.",
+  "action": "Do not guess. Ask your doctor. Ask about testing. Read the label.",
+  "cta": "Tried a booster? Did it work? Tell me below."
+ },
+ "C": {
+  "h": [
+   [
+    "Testosterone boosters",
+    84,
+    "i",
+    "Testosterone boosters"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "Check the evidence.",
+    60,
+    "l",
+    "Check the evidence",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Not regulated",
+    100,
+    "i",
+    "not regulated"
+   ],
+   [
+    "like medicines",
+    100,
+    "l",
+    "like medicines"
+   ],
+   [
+    "Claims can run ahead of the science.",
+    50,
+    "s",
+    "So claims",
+    36
+   ]
+  ],
+  "mv": "bars",
+  "vd": "not regulated",
+  "s": [
+   [
+    "Review of 50 products",
+    64,
+    "l",
+    "reviewed 50"
+   ],
+   [
+    "90% claimed to boost T,",
+    64,
+    "i",
+    "90 percent"
+   ],
+   [
+    "but only",
+    64,
+    "i",
+    "but only"
+   ]
+  ],
+  "n": [
+   24.8
+  ],
+  "dec": 1,
+  "suf": "%",
+  "nd": "24.8 percent",
+  "sa": [
+   [
+    "had data to back it",
+    64,
+    "l",
+    "data to back"
+   ]
+  ],
+  "sb": [
+   [
+    "Claimed to boost T",
+    1,
+    "l"
+   ],
+   [
+    "Had supporting data",
+    0.28,
+    "y"
+   ]
+  ],
+  "bd": "data to back",
+  "foot": "Review of 50 supplements from a web search. Not a trial.",
+  "fd": "data to back",
+  "a": [
+   [
+    "Do not guess.",
+    100,
+    "i",
+    "Do not guess"
+   ]
+  ],
+  "p": [
+   [
+    "Ask your doctor",
+    "Ask your doctor"
+   ],
+   [
+    "Ask about testing",
+    "Ask about testing"
+   ],
+   [
+    "Read the label",
+    "Read the label"
+   ]
+  ],
+  "c": [
+   [
+    "Tried a booster?",
+    100,
+    "i",
+    "Tried a"
+   ],
+   [
+    "Did it work?",
+    100,
+    "i",
+    "Did it work"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "ht": 660,
+  "brk": 99,
+  "nfs": 300,
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}

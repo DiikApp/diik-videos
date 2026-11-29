@@ -1,0 +1,154 @@
+{
+ "name": "diik-stage2-l-citrulline",
+ "stageLabel": "Stage 2 of 6: nutrition and supplements",
+ "narration": {
+  "hook": "L-citrulline for erectile dysfunction: hype or help? One small trial has numbers.",
+  "mech": "Nitric oxide relaxes blood vessels. Your body makes it from citrulline.",
+  "stat": "In a trial of just 24 men with mild ED, 50 percent improved erection hardness on citrulline. Only 8 percent did on placebo. Tiny study, so more research is needed.",
+  "action": "Be careful. Ask your doctor first. Check your health. Ignore big claims.",
+  "cta": "Tried supplements? Did they help? Tell me below."
+ },
+ "C": {
+  "h": [
+   [
+    "L-citrulline for",
+    84,
+    "i",
+    "L-citrulline"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "Hype or help?",
+    60,
+    "l",
+    "hype or help",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Nitric oxide",
+    100,
+    "i",
+    "Nitric oxide"
+   ],
+   [
+    "relaxes vessels",
+    100,
+    "l",
+    "relaxes blood"
+   ],
+   [
+    "Your body makes it from citrulline.",
+    50,
+    "s",
+    "Your body makes",
+    36
+   ]
+  ],
+  "mv": "bubbles",
+  "vd": "Nitric oxide",
+  "s": [
+   [
+    "Trial of just 24 men",
+    64,
+    "l",
+    "trial of just"
+   ],
+   [
+    "with mild ED:",
+    64,
+    "i",
+    "with mild"
+   ]
+  ],
+  "n": [
+   50
+  ],
+  "suf": "%",
+  "nd": "50 percent",
+  "sa": [
+   [
+    "improved erection hardness",
+    64,
+    "l",
+    "improved erection"
+   ]
+  ],
+  "sb": [
+   [
+    "Placebo",
+    0.17,
+    "l"
+   ],
+   [
+    "Citrulline",
+    1,
+    "y"
+   ]
+  ],
+  "bd": "Only 8 percent",
+  "foot": "Small sequential single-blind trial: a signal, not proof.",
+  "fd": "Only 8 percent",
+  "a": [
+   [
+    "Be careful.",
+    100,
+    "i",
+    "Be careful"
+   ]
+  ],
+  "p": [
+   [
+    "Ask your doctor",
+    "Ask your doctor"
+   ],
+   [
+    "Check your health",
+    "Check your health"
+   ],
+   [
+    "Ignore big claims",
+    "Ignore big claims"
+   ]
+  ],
+  "c": [
+   [
+    "Tried supplements?",
+    84,
+    "i",
+    "Tried supplements"
+   ],
+   [
+    "Did they help?",
+    84,
+    "i",
+    "Did they"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "ht": 660,
+  "brk": 99,
+  "dec": 0,
+  "nfs": 300,
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}
