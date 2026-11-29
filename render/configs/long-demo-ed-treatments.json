@@ -1,0 +1,73 @@
+{
+ "name": "long-demo-ed-treatments",
+ "audioDir": "long-demo",
+ "duration": 46.95,
+ "clips": [
+  {
+   "file": "s1.mp3",
+   "at": 0.4
+  },
+  {
+   "file": "s2.mp3",
+   "at": 7.82
+  },
+  {
+   "file": "s3.mp3",
+   "at": 21.07
+  },
+  {
+   "file": "s4.mp3",
+   "at": 32.57
+  }
+ ],
+ "C": {
+  "b": [
+   0,
+   7.52,
+   20.77,
+   32.27,
+   46.95
+  ],
+  "at": [
+   0.4,
+   7.82,
+   21.07,
+   32.57
+  ],
+  "dur": [
+   6.922449,
+   12.747755,
+   10.997551,
+   13.479184
+  ],
+  "narr": [
+   "It's two in the morning, and you've just typed \"erectile dysfunction\" into a search bar. You're not alone.",
+   "The American Urological Association estimates that as many as 150 million men worldwide live with it. And most of what you'll find online is either a sales pitch or a scare story.",
+   "So here's the clear version: every treatment, in the order doctors usually work through them. And the first step isn't a pill. It's the step almost everyone skips.",
+   "Step one is not a treatment. It's a check-up. A doctor will usually check your blood pressure, ask about your medicines, and may order blood tests for things like cholesterol, blood sugar and testosterone."
+  ],
+  "caps": [
+   [
+    "It's two in the morning, and you've just typed \"erectile dysfunction\" into a search bar.",
+    "You're not alone."
+   ],
+   [
+    "The American Urological Association estimates that as many as 150 million men worldwide live with it.",
+    "And most of what you'll find online is either a sales pitch or a scare story."
+   ],
+   [
+    "So here's the clear version: every treatment,",
+    "in the order doctors usually work through them.",
+    "And the first step isn't a pill.",
+    "It's the step almost everyone skips."
+   ],
+   [
+    "Step one is not a treatment.",
+    "It's a check-up.",
+    "A doctor will usually check your blood pressure,",
+    "ask about your medicines, and may order blood tests for things like cholesterol,",
+    "blood sugar and testosterone."
+   ]
+  ]
+ }
+}

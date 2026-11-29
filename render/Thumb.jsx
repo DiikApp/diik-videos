@@ -1,0 +1,41 @@
+import { Person, SAM, DOC } from './Long.jsx';
+const lilac = '#D4A7FC', yellow = '#FFD23F', ink = '#F7F3FC', ground = '#1D1523', purple = '#6a3591';
+const F = 'Inter, sans-serif';
+const Pill = ({ x, y, r = 0, s = 1 }) => (<g transform={'translate(' + x + ',' + y + ') rotate(' + r + ') scale(' + s + ')'}>
+  <rect x='-110' y='-44' width='220' height='88' rx='44' fill='#F4F1F7' /><path d='M0 -44 L0 44 L66 44 A44 44 0 0 0 66 -44 Z' fill='#7D45A8' transform='translate(44,0)' /><rect x='-110' y='-44' width='220' height='88' rx='44' fill='none' stroke='#fff' strokeWidth='3' opacity='0.4' />
+  <path d='M-150 -90 L150 90 M150 -90 L-150 90' stroke='#FF4D4D' strokeWidth='22' strokeLinecap='round' /></g>);
+const Base = ({ children }) => (<div style={{ width: 1280, height: 720, position: 'relative', overflow: 'hidden', fontFamily: F, background: 'radial-gradient(circle at 900px 380px, #7B3FA6 0%, #3A1F52 45%, #1D1523 100%)' }}>{children}<div style={{ position: 'absolute', right: 34, bottom: 26, display: 'flex', alignItems: 'center', gap: 10, fontSize: 34, fontWeight: 500, color: ink }}><div style={{ width: 16, height: 16, borderRadius: 8, background: lilac }} />Diik</div></div>);
+const Txt = ({ x, y, size, color, w = 800, children, ls = -2 }) => (<div style={{ position: 'absolute', left: x, top: y, width: w, fontFamily: F, fontWeight: 800, fontSize: size, lineHeight: 0.95, color, letterSpacing: ls, textTransform: 'uppercase', whiteSpace: 'nowrap', textShadow: '0 6px 0 rgba(0,0,0,0.35)' }}>{children}</div>);
+export default function Thumb({ v }) {
+  if (v === 'A') return (<Base>
+    <Txt x={60} y={70} size={44} color={lilac} ls={2}>Erectile dysfunction</Txt>
+    <Txt x={56} y={135} size={235} color={yellow} w={800}>Step 1</Txt>
+    <Txt x={60} y={385} size={108} color={ink} w={800}>isn't a pill</Txt>
+    <div style={{ position: 'absolute', left: 60, top: 560, background: ink, color: ground, fontFamily: F, fontWeight: 800, fontSize: 40, padding: '12px 26px', borderRadius: 16, textTransform: 'uppercase' }}>Every treatment explained</div>
+    <svg width='1280' height='720' viewBox='0 0 1280 720' style={{ position: 'absolute', left: 0, top: 0 }}>
+      <Person x={1075} y={900} s={2.0} t={0.4} phase={1} shirt='#4F7DA8' mood='other' arms={{ l: [-140, -40, -110, -120], r: [140, -40, 110, -120] }} {...SAM} />
+      <Pill x={1110} y={150} r={-14} s={0.8} />
+    </svg>
+  </Base>);
+  if (v === 'B') return (<Base>
+    <Txt x={60} y={70} size={44} color={lilac} ls={2}>Erectile dysfunction</Txt>
+    <Txt x={56} y={130} size={200} color={yellow} w={900}>6 steps</Txt>
+    <Txt x={60} y={345} size={120} color={ink} w={600}>in order</Txt>
+    <svg width='1280' height='720' viewBox='0 0 1280 720' style={{ position: 'absolute', left: 0, top: 0 }}>
+      {[0, 1, 2, 3, 4, 5].map((i) => <rect key={i} x={690 + i * 96} y={640 - (70 + i * 70)} width='86' height={70 + i * 70} rx='14' fill={i === 0 ? yellow : 'rgba(212,167,252,' + (0.35 + i * 0.1) + ')'} stroke={i === 0 ? '#fff' : 'rgba(255,255,255,0.35)'} strokeWidth='3' />)}
+      {[1, 2, 3, 4, 5, 6].map((n, i) => <text key={n} x={733 + i * 96} y={640 - (70 + i * 70) + 56} textAnchor='middle' fontFamily={F} fontWeight='800' fontSize='46' fill={i === 0 ? ground : ink}>{n}</text>)}
+      <Person x={560} y={705} s={0.68} t={0.4} phase={1} shirt='#4F7DA8' mood='smile' arms={{ l: [-120, -40, -100, 20], r: [120, -40, 100, 20] }} {...SAM} />
+    </svg>
+  </Base>);
+  return (<Base>
+    <Txt x={60} y={70} size={44} color={lilac} ls={2}>Erectile dysfunction</Txt>
+    <Txt x={56} y={130} size={132} color={ink} w={620}>Doctors</Txt>
+    <Txt x={56} y={250} size={132} color={ink} w={620}>check</Txt>
+    <Txt x={52} y={385} size={200} color={yellow} w={640}>first</Txt>
+    <svg width='1280' height='720' viewBox='0 0 1280 720' style={{ position: 'absolute', left: 0, top: 0 }}>
+      <Person x={930} y={800} s={2.1} t={0.4} phase={2} shirt='#6a3591' coat='#F4F1F7' mood='smile' arms={{ l: [-140, -50, -100, -110], r: [140, -50, 100, -110] }} {...DOC} />
+      <Person x={1185} y={870} s={1.5} t={0.4} phase={1} shirt='#4F7DA8' mood='smile' arms={{ l: [-140, -40, -100, 20], r: [140, -40, 100, 20] }} {...SAM} />
+      <g transform='translate(1170,170)'><rect x='-88' y='-72' width='176' height='144' rx='26' fill={ink} /><path d='M0 46 C-50 14 -58 -12 -38 -30 C-22 -42 -6 -34 0 -18 C6 -34 22 -42 38 -30 C58 -12 50 14 0 46 Z' fill='#FF4D4D' /></g>
+    </svg>
+  </Base>);
+}
