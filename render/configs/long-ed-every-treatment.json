@@ -1,0 +1,327 @@
+{
+ "name": "long-ed-every-treatment",
+ "audioDir": "long-ed",
+ "duration": 493.3,
+ "clips": [
+  {
+   "file": "hook1.mp3",
+   "at": 0.4
+  },
+  {
+   "file": "hook2.mp3",
+   "at": 7.82
+  },
+  {
+   "file": "hook3.mp3",
+   "at": 21.07
+  },
+  {
+   "file": "mech.mp3",
+   "at": 32.57
+  },
+  {
+   "file": "step1.mp3",
+   "at": 83.75
+  },
+  {
+   "file": "step1b.mp3",
+   "at": 97.72
+  },
+  {
+   "file": "step1c.mp3",
+   "at": 120.74
+  },
+  {
+   "file": "life.mp3",
+   "at": 156.56
+  },
+  {
+   "file": "mind.mp3",
+   "at": 199.09
+  },
+  {
+   "file": "pills1.mp3",
+   "at": 235.8
+  },
+  {
+   "file": "pills2.mp3",
+   "at": 281.85
+  },
+  {
+   "file": "step5.mp3",
+   "at": 308.87
+  },
+  {
+   "file": "step6.mp3",
+   "at": 353.96
+  },
+  {
+   "file": "order.mp3",
+   "at": 385.78
+  },
+  {
+   "file": "unproven.mp3",
+   "at": 404.49
+  },
+  {
+   "file": "close.mp3",
+   "at": 451.98
+  }
+ ],
+ "C": {
+  "b": [
+   0,
+   7.52,
+   20.77,
+   32.27,
+   83.45,
+   97.42,
+   120.44,
+   156.26,
+   198.79,
+   235.5,
+   281.55,
+   308.57,
+   353.66,
+   385.48,
+   404.19,
+   451.68,
+   493.3
+  ],
+  "at": [
+   0.4,
+   7.82,
+   21.07,
+   32.57,
+   83.75,
+   97.72,
+   120.74,
+   156.56,
+   199.09,
+   235.8,
+   281.85,
+   308.87,
+   353.96,
+   385.78,
+   404.49,
+   451.98
+  ],
+  "dur": [
+   6.922449,
+   12.747755,
+   10.997551,
+   50.677551,
+   13.479184,
+   22.517551,
+   35.317551,
+   42.03102,
+   36.205714,
+   45.557551,
+   26.514286,
+   44.59102,
+   31.320816,
+   18.207347,
+   46.994286,
+   40.124082
+  ],
+  "narr": [
+   "It's two in the morning, and you've just typed \"erectile dysfunction\" into a search bar. You're not alone.",
+   "The American Urological Association estimates that as many as 150 million men worldwide live with it. And most of what you'll find online is either a sales pitch or a scare story.",
+   "So here's the clear version: every treatment, in the order doctors usually work through them. And the first step isn't a pill. It's the step almost everyone skips.",
+   "First, what's actually happening. An erection is a blood-flow event. Nerves send the signal, hormones set the stage, and the arteries in the penis relax and widen so blood can flow in and stay. Which means anything that damages blood vessels or nerves, disturbs hormones, or loads the mind with stress can get in the way. That's why doctors treat erectile dysfunction as a symptom, not a disease. The NHS lists high blood pressure, high cholesterol, diabetes, depression, anxiety and hormone problems as common underlying causes. It also says an occasional off night, usually down to stress, tiredness or too much alcohol, is normal. What we're talking about here is the pattern that keeps coming back.",
+   "Step one is not a treatment. It's a check-up. A doctor will usually check your blood pressure, ask about your medicines, and may order blood tests for things like cholesterol, blood sugar and testosterone.",
+   "Some common medicines, including some for blood pressure, depression and anxiety, can contribute, and a doctor may be able to switch them. Here's why this step matters. Erectile dysfunction and heart disease share a root: damaged blood vessels. The arteries in the penis are small, so they can show trouble before bigger ones do.",
+   "A meta-analysis published in 2013, pooling studies of about ninety-three thousand men, found that men with erectile dysfunction had around a forty-four percent higher risk of cardiovascular events than men without it. That's a statistical link across a population, not a prediction for any one man. But it's why Australian guidelines say men with risk factors should be screened, and why a man with angina should have his heart assessed before starting treatment. For many men, this conversation is the first time anyone has looked at their heart health.",
+   "Step two is lifestyle, and I know that sounds like a cop-out, so here's what it means in practice. The NHS advice is specific: lose weight if you're carrying extra, stop smoking, eat a healthy diet, move every day, work on stress, and keep alcohol within fourteen units a week. It even suggests a break from cycling if you ride more than three hours a week. Australian guidelines go further and say lifestyle changes should accompany every treatment, whichever one you choose. Not instead of treatment. Alongside it. Everything on that list helps your blood vessels, and your blood vessels are what an erection runs on.",
+   "Step three is the mind, and it isn't only for so-called psychological cases. Erectile dysfunction creates anxiety, anxiety makes erections harder, and the loop feeds itself. One bad night leads to worry about the next, and the worry alone can be enough. Talking therapy, ideally with a counsellor or sex therapist, can help with performance anxiety, stress and strain in a relationship, and the Australian guidelines recommend it alongside medical care. The NHS notes that waiting lists can be long, and that private therapists are an option.",
+   "Step four is the one most people think of first: pills. The class is called PDE5 inhibitors, and there are four of them: sildenafil, tadalafil, vardenafil and avanafil. They don't create desire, and they don't work on their own. They help the blood vessels respond when you're aroused. In the UK, sildenafil can be bought from a pharmacy and the others need a prescription. Australian guidelines call this class an effective first-line medical therapy, and a UK NHS pathway says medication treats at least two thirds of men successfully. Timing around food and alcohol can affect how well they work, and if one doesn't suit you, doctors may try another.",
+   "Two warnings. First, they're not safe with nitrate medicines, which are often prescribed for chest pain. That's exactly why the doctor visit comes first. Second, the NHS warns that many websites sell fake or unregulated pills with unknown ingredients. If you buy online, check the pharmacy is registered with the UK pharmacy regulator, the GPhC, or your country's equivalent.",
+   "Step five is for when pills don't work or aren't suitable. There are two main options. A vacuum device is a pump that draws blood into the penis, with a band to hold it there. The NHS says these work for most men and can be used when medicines don't suit, and Australian guidelines say to use them for limited periods to protect the skin. The other option is injection therapy, taught and supervised by a specialist. Australian guidelines rate it as an effective second-line choice, with one important risk: a prolonged erection called priapism. UK guidance says an erection lasting more than four hours is an emergency, and you should get urgent medical help.",
+   "Step six is a surgical implant. A device is placed inside the penis, and Mayo Clinic says it's typically recommended after other treatments have failed. Australian guidelines say inflatable versions are generally preferred, and they stress that the operation is irreversible, so choosing the right patient, thorough counselling and infection prevention all matter. It's a serious decision, and it's rarely where anyone starts. It exists for men the earlier steps haven't helped.",
+   "A quick note on order. I've put these in sequence by how invasive they are, but it's a map, not a queue. The American Urological Association says all treatments that aren't contraindicated can be discussed as first-line options, and the choice should be made together with your doctor.",
+   "Now, the things you'll see advertised that aren't on that map. Low-intensity shockwave therapy shows promise in mild to moderate cases, but Australian guidelines say the protocols aren't standardised and the long-term effects are unknown, so it should only be offered within clinical trials. Platelet-rich plasma and similar regenerative injections remain largely experimental. The American Urological Association, the Sexual Medicine Society of North America and the European Association of Urology all recommend against using them outside research settings, and a meta-analysis of seven randomised trials found no clear advantage over placebo. Supplements and testosterone boosters are a story of their own, and we cover them in separate videos.",
+   "So, back to that two a.m. search. Here's what to do after it. Book an appointment, and treat it as a health check, because that's what it is. Ask about your blood pressure, cholesterol, blood sugar and any medicines you take. Then work through the steps with your doctor, one at a time. The first step on this list might matter more than all the others, because the problem you searched for at two in the morning could be the first sign of something worth catching early. If this helped, there's more on every stage at diik dot app, a private, evidence-led guide for men. This video is general information, not medical advice."
+  ],
+  "caps": [
+   [
+    "It's two in the morning, and you've just typed \"erectile dysfunction\" into a search bar.",
+    "You're not alone."
+   ],
+   [
+    "The American Urological Association estimates that as many as 150 million men worldwide live with it.",
+    "And most of what you'll find online is either a sales pitch or a scare story."
+   ],
+   [
+    "So here's the clear version: every treatment,",
+    "in the order doctors usually work through them.",
+    "And the first step isn't a pill.",
+    "It's the step almost everyone skips."
+   ],
+   [
+    "First, what's actually happening.",
+    "An erection is a blood-flow event.",
+    "Nerves send the signal, hormones set the stage,",
+    "and the arteries in the penis relax and widen so blood can flow in and stay.",
+    "Which means anything that damages blood vessels or nerves, disturbs hormones,",
+    "or loads the mind with stress can get in the way.",
+    "That's why doctors treat erectile dysfunction as a symptom, not a disease.",
+    "The NHS lists high blood pressure, high cholesterol, diabetes, depression,",
+    "anxiety and hormone problems as common underlying causes.",
+    "It also says an occasional off night, usually down to stress,",
+    "tiredness or too much alcohol, is normal.",
+    "What we're talking about here is the pattern that keeps coming back."
+   ],
+   [
+    "Step one is not a treatment.",
+    "It's a check-up.",
+    "A doctor will usually check your blood pressure,",
+    "ask about your medicines, and may order blood tests for things like cholesterol,",
+    "blood sugar and testosterone."
+   ],
+   [
+    "Some common medicines, including some for blood pressure, depression and anxiety, can contribute,",
+    "and a doctor may be able to switch them.",
+    "Here's why this step matters.",
+    "Erectile dysfunction and heart disease share a root: damaged blood vessels.",
+    "The arteries in the penis are small,",
+    "so they can show trouble before bigger ones do."
+   ],
+   [
+    "A meta-analysis published in 2013,",
+    "pooling studies of about ninety-three thousand men,",
+    "found that men with erectile dysfunction had around a forty-four percent higher risk of cardiovascular events than men without it.",
+    "That's a statistical link across a population,",
+    "not a prediction for any one man.",
+    "But it's why Australian guidelines say men with risk factors should be screened,",
+    "and why a man with angina should have his heart assessed before starting treatment.",
+    "For many men, this conversation is the first time anyone has looked at their heart health."
+   ],
+   [
+    "Step two is lifestyle, and I know that sounds like a cop-out,",
+    "so here's what it means in practice.",
+    "The NHS advice is specific: lose weight if you're carrying extra, stop smoking, eat a healthy diet, move every day, work on stress,",
+    "and keep alcohol within fourteen units a week.",
+    "It even suggests a break from cycling if you ride more than three hours a week.",
+    "Australian guidelines go further and say lifestyle changes should accompany every treatment,",
+    "whichever one you choose.",
+    "Not instead of treatment.",
+    "Alongside it.",
+    "Everything on that list helps your blood vessels,",
+    "and your blood vessels are what an erection runs on."
+   ],
+   [
+    "Step three is the mind, and it isn't only for so-called psychological cases.",
+    "Erectile dysfunction creates anxiety,",
+    "anxiety makes erections harder,",
+    "and the loop feeds itself.",
+    "One bad night leads to worry about the next,",
+    "and the worry alone can be enough.",
+    "Talking therapy, ideally with a counsellor or sex therapist,",
+    "can help with performance anxiety,",
+    "stress and strain in a relationship,",
+    "and the Australian guidelines recommend it alongside medical care.",
+    "The NHS notes that waiting lists can be long,",
+    "and that private therapists are an option."
+   ],
+   [
+    "Step four is the one most people think of first: pills.",
+    "The class is called PDE5 inhibitors,",
+    "and there are four of them: sildenafil, tadalafil,",
+    "vardenafil and avanafil.",
+    "They don't create desire, and they don't work on their own.",
+    "They help the blood vessels respond when you're aroused.",
+    "In the UK, sildenafil can be bought from a pharmacy and the others need a prescription.",
+    "Australian guidelines call this class an effective first-line medical therapy,",
+    "and a UK NHS pathway says medication treats at least two thirds of men successfully.",
+    "Timing around food and alcohol can affect how well they work,",
+    "and if one doesn't suit you, doctors may try another."
+   ],
+   [
+    "Two warnings.",
+    "First, they're not safe with nitrate medicines,",
+    "which are often prescribed for chest pain.",
+    "That's exactly why the doctor visit comes first.",
+    "Second, the NHS warns that many websites sell fake or unregulated pills with unknown ingredients.",
+    "If you buy online, check the pharmacy is registered with the UK pharmacy regulator, the GPhC,",
+    "or your country's equivalent."
+   ],
+   [
+    "Step five is for when pills don't work or aren't suitable.",
+    "There are two main options.",
+    "A vacuum device is a pump that draws blood into the penis,",
+    "with a band to hold it there.",
+    "The NHS says these work for most men and can be used when medicines don't suit,",
+    "and Australian guidelines say to use them for limited periods to protect the skin.",
+    "The other option is injection therapy,",
+    "taught and supervised by a specialist.",
+    "Australian guidelines rate it as an effective second-line choice,",
+    "with one important risk: a prolonged erection called priapism.",
+    "UK guidance says an erection lasting more than four hours is an emergency,",
+    "and you should get urgent medical help."
+   ],
+   [
+    "Step six is a surgical implant.",
+    "A device is placed inside the penis,",
+    "and Mayo Clinic says it's typically recommended after other treatments have failed.",
+    "Australian guidelines say inflatable versions are generally preferred,",
+    "and they stress that the operation is irreversible,",
+    "so choosing the right patient,",
+    "thorough counselling and infection prevention all matter.",
+    "It's a serious decision, and it's rarely where anyone starts.",
+    "It exists for men the earlier steps haven't helped."
+   ],
+   [
+    "A quick note on order.",
+    "I've put these in sequence by how invasive they are, but it's a map, not a queue.",
+    "The American Urological Association says all treatments that aren't contraindicated can be discussed as first-line options,",
+    "and the choice should be made together with your doctor."
+   ],
+   [
+    "Now, the things you'll see advertised that aren't on that map.",
+    "Low-intensity shockwave therapy shows promise in mild to moderate cases,",
+    "but Australian guidelines say the protocols aren't standardised and the long-term effects are unknown,",
+    "so it should only be offered within clinical trials.",
+    "Platelet-rich plasma and similar regenerative injections remain largely experimental.",
+    "The American Urological Association,",
+    "the Sexual Medicine Society of North America and the European Association of Urology all recommend against using them outside research settings,",
+    "and a meta-analysis of seven randomised trials found no clear advantage over placebo.",
+    "Supplements and testosterone boosters are a story of their own,",
+    "and we cover them in separate videos."
+   ],
+   [
+    "So, back to that two a.",
+    "m.",
+    "search.",
+    "Here's what to do after it.",
+    "Book an appointment, and treat it as a health check,",
+    "because that's what it is.",
+    "Ask about your blood pressure, cholesterol,",
+    "blood sugar and any medicines you take.",
+    "Then work through the steps with your doctor, one at a time.",
+    "The first step on this list might matter more than all the others,",
+    "because the problem you searched for at two in the morning could be the first sign of something worth catching early.",
+    "If this helped, there's more on every stage at diik dot app, a private,",
+    "evidence-led guide for men.",
+    "This video is general information, not medical advice."
+   ]
+  ],
+  "scenes": [
+   "hook1",
+   "hook2",
+   "hook3",
+   "mech",
+   "checkup",
+   "meds",
+   "risk",
+   "life",
+   "mind",
+   "pills",
+   "warn",
+   "devices",
+   "implant",
+   "map",
+   "unproven",
+   "close"
+  ]
+ }
+}
