@@ -14,6 +14,7 @@ const Person = ({ x, y, s = 1, t, phase = 0, skin, skinShade, hair, hairStyle = 
   const nod = Math.sin(t * 0.9 + phase) * 1.6 + tilt;
   const bc = (t + phase) % 3.9;
   const blink = bc < 0.13 ? 0.08 : 1;
+  const shock = mood === 'shock';
   const mouth = mood === 'smile' ? 'M-17 -192 Q0 -177 17 -192' : mood === 'flat' ? 'M-14 -190 Q0 -191 14 -190' : 'M-15 -187 Q0 -196 15 -187';
   const A = arms || { l: [-125, -60, -80, -20], r: [125, -60, 80, -20] };
   const arm = (side, a) => { const sx = side * 92, sy = -128; return (
@@ -37,13 +38,13 @@ const Person = ({ x, y, s = 1, t, phase = 0, skin, skinShade, hair, hairStyle = 
           : hairStyle === 'bald' ? <path d='M-58 -236 Q-56 -252 -40 -258 Q-58 -248 -58 -236 Z' fill={hair} />
           : <path d='M-61 -226 Q-70 -296 0 -296 Q70 -296 61 -226 Q56 -258 20 -266 Q-14 -250 -40 -262 Q-56 -252 -61 -226 Z' fill={hair} />}
         {beard ? <path d='M-52 -212 Q-46 -166 0 -160 Q46 -166 52 -212 Q40 -184 0 -184 Q-40 -184 -52 -212 Z' fill={hair} opacity='0.55' /> : null}
-        <path d='M-36 -250 Q-24 -256 -12 -250' stroke={hair} strokeWidth='6' strokeLinecap='round' fill='none' />
-        <path d='M12 -250 Q24 -256 36 -250' stroke={hair} strokeWidth='6' strokeLinecap='round' fill='none' />
-        <ellipse cx='-24' cy='-228' rx='7' ry={8 * blink} fill='#2A1D33' /><ellipse cx='24' cy='-228' rx='7' ry={8 * blink} fill='#2A1D33' />
+        <path d={shock ? 'M-38 -262 Q-24 -272 -10 -260' : 'M-36 -250 Q-24 -256 -12 -250'} stroke={hair} strokeWidth='6' strokeLinecap='round' fill='none' />
+        <path d={shock ? 'M10 -260 Q24 -272 38 -262' : 'M12 -250 Q24 -256 36 -250'} stroke={hair} strokeWidth='6' strokeLinecap='round' fill='none' />
+        <ellipse cx='-24' cy='-228' rx={shock ? 10 : 7} ry={(shock ? 12 : 8) * blink} fill='#2A1D33' /><ellipse cx='24' cy='-228' rx={shock ? 10 : 7} ry={(shock ? 12 : 8) * blink} fill='#2A1D33' />
         <circle cx='-22' cy='-231' r='2' fill='#fff' opacity={blink > 0.5 ? 0.8 : 0} /><circle cx='26' cy='-231' r='2' fill='#fff' opacity={blink > 0.5 ? 0.8 : 0} />
         {glasses ? <g stroke='#2A1D33' strokeWidth='4' fill='rgba(255,255,255,0.08)'><circle cx='-24' cy='-228' r='21' /><circle cx='24' cy='-228' r='21' /><path d='M-3 -230 L3 -230' /></g> : null}
         <path d='M-4 -216 Q0 -204 6 -208' stroke={skinShade || skin} strokeWidth='5' strokeLinecap='round' fill='none' />
-        <path d={mouth} stroke='#4A2C3A' strokeWidth='5' strokeLinecap='round' fill='none' />
+        {shock ? <ellipse cx='0' cy='-186' rx='15' ry='19' fill='#4A1F2E' /> : <path d={mouth} stroke='#4A2C3A' strokeWidth='5' strokeLinecap='round' fill='none' />}
       </g>
       {children}
     </g>
