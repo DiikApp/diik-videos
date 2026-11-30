@@ -1,0 +1,13 @@
+{"name":"diik-stage1-weight-belly-fat","stageLabel":"Stage 1 of 6: discreet, evidence-led guidance",
+"narration":{"hook":"Does belly fat make erectile dysfunction more likely? Here's what pooled research found.","mech":"Excess body fat can strain your blood vessels and hormones.","stat":"A review of 45 studies and 42,489 men linked obesity to 1.6 times the odds of ED. Observational: a link, not proof.","action":"Move daily. Eat more whole foods. Ask your doctor about weight.","cta":"Has weight changed anything for you? Tell me below."},
+"C":{"ht":660,"h":[["Does belly fat make",84,"i","Does belly fat make"],["erectile",132,"y","erectile"],["dysfunction?",132,"y","dysfunction"],["Pooled research found.",60,"l","pooled research",44]],
+"m":[["Excess body fat",100,"i","Excess body fat"],["strains vessels",100,"l","strain your blood"],["Flow and hormones are affected.",50,"s","hormones",36]],
+"mv":"bars","vd":"Excess body fat","brk":99,
+"s":[["A review of",64,"l","A review"],["45 studies, 42,489 men",64,"i","45 studies"],["linked obesity to",64,"i","linked obesity"]],
+"n":[1.6],"dec":1,"suf":"x","nfs":300,"nd":"1.6 times",
+"sa":[["the odds of ED",64,"l","odds of ED"]],
+"sb":[["Normal weight",0.63,"l"],["Obesity",1,"y"]],"bd":"odds of ED",
+"foot":"Meta-analysis of observational studies: a link, not proof.","fd":"Observational",
+"a":[["Start here.",100,"i","Move daily"]],"p":[["Move daily","Move daily"],["Whole foods","whole foods"],["Ask your doctor","Ask your doctor"]],
+"c":[["Has weight changed",100,"i","Has weight"],["anything for you?",100,"i","anything for"],["Tell me below.",76,"l","Tell me",50]],
+"bd2":"Tell me","fd2":"Tell me"}}

@@ -1,0 +1,12 @@
+{"name":"diik-stage2-vitamin-d","stageLabel":"Stage 2 of 6: nutrition and supplements",
+"narration":{"hook":"Does low vitamin D raise your risk of erectile dysfunction? Researchers looked.","mech":"Vitamin D may influence blood vessels and hormones involved in erections.","stat":"A review of 8 studies and 4,055 men linked vitamin D deficiency to lower erection scores. Low quality: a link, not proof.","action":"Check first. Ask your doctor about a blood test. Eat vitamin D foods.","cta":"Have you ever had your vitamin D checked? Tell me below."},
+"C":{"ht":660,"h":[["Does low vitamin D",84,"i","Does low vitamin D"],["erectile",132,"y","erectile"],["dysfunction?",132,"y","dysfunction"],["Researchers looked.",60,"l","Researchers looked",44]],
+"m":[["Vitamin D may",100,"i","Vitamin D may"],["affect vessels",100,"l","blood vessels"],["and hormones involved in erections.",50,"s","hormones",36]],
+"mv":"bars","vd":"Vitamin D may","brk":99,
+"s":[["A review of",64,"l","A review"]],
+"n":[8],"dec":0,"suf":"","nfs":300,"nd":"8 studies",
+"sa":[["studies, 4,055 men",64,"l","4,055"],["low D: lower scores",64,"i","lower erection"]],
+"foot":"Cross-sectional studies, low quality: a link, not proof.","fd":"Low quality",
+"a":[["Simple steps.",100,"i","Check first"]],"p":[["Check first","Check first"],["Ask for a test","blood test"],["Vitamin D foods","vitamin D foods"]],
+"c":[["Ever had your",100,"i","Have you ever"],["vitamin D checked?",100,"i","vitamin D checked"],["Tell me below.",76,"l","Tell me",50]],
+"bd2":"Tell me","fd2":"Tell me"}}
