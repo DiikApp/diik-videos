@@ -13,3 +13,9 @@
 ## 2026-11-29 evening, schedule sync
 - All pending posts re-timed so every video goes out on all 4 channels at the same time (customScheduled). Slots: 08:30, 13:00, 19:30 London. V1 X+TikTok 20:55 tonight; V2 IG/X/TikTok 22:03 tonight (its YouTube post had already gone at 20:11).
 - Plan: Nov 30 08:30 walking, 13:00 smoking-alcohol, 19:30 kegels; Dec 1 08:30 heart-signal, 13:00 mediterranean-diet, 19:30 l-citrulline; Dec 2 08:30 testosterone-boosters. Next free slot: Dec 2 13:00.
+
+## 2026-11-30 daily run
+- Videos (IG, YouTube, X, TikTok = 8 posts, all scheduled, same time per video): diik-stage1-weight-belly-fat (33.4 s) Dec 2 13:00 London; diik-stage2-vitamin-d (32.2 s) Dec 2 19:30 London. Only 2 of 3 made.
+- Sources opened: Pizzol 2020 Rev Endocr Metab Disord meta-analysis via UroToday abstract (45 studies, 42,489 men, obesity OR 1.60, CI 1.29-1.98); Crafa 2020 Nutrients meta-analysis, PubMed + PMC full text (8 cross-sectional studies, 4,055 men, low quality).
+- Problems: tongkat-ali skipped (PubMed fetch blocked, no abstract opened); performance-anxiety replacement skipped (PMC reCAPTCHA). Beetroot still skipped. Vitamin D video covers vitamin D only, no zinc claim. Local git was detached HEAD: pushed with HEAD:main. add_repo tool unavailable; repo already cloned.
+- ElevenLabs: 774 characters used this run; about 26,985 left of 37,387 (resets about 2026-12-28). Queue depth about 10 posts per channel; next free slot Dec 3 08:30.

@@ -45,21 +45,23 @@
    "hook": "Tongkat ali for erectile dysfunction: what does the research say?",
    "angle": "Popular herbal supplement; small trials, mixed quality.",
    "check": "Systematic reviews on tongkat ali and testosterone / erectile function; safety notes",
-   "mv": "rings"
+   "mv": "rings",
+   "note": "2026-11-30: skipped, PubMed/PMC fetches blocked, no opened source. Retry with another source."
   },
   {
    "id": "stage2-vitamin-d-zinc",
    "stage": 2,
-   "status": "todo",
+   "status": "queued",
    "hook": "Vitamin D and zinc for erectile dysfunction?",
    "angle": "Low levels are linked with problems; taking more only helps if you were actually low. Test, don't guess.",
    "check": "Observational links between low vitamin D and ED; trials of supplementation; zinc excess risks",
-   "mv": "bars"
+   "mv": "bars",
+   "note": "2026-11-30: video diik-stage2-vitamin-d covers vitamin D only (zinc not sourced)."
   },
   {
    "id": "stage1-weight-belly-fat",
    "stage": 1,
-   "status": "todo",
+   "status": "queued",
    "hook": "Does belly fat make erectile dysfunction more likely?",
    "angle": "Waist size, obesity and erectile function; weight loss trials.",
    "check": "Large cohort/meta-analysis numbers on obesity and ED; weight-loss intervention trials",
