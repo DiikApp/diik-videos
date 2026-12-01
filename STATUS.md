@@ -25,3 +25,9 @@
 - Sources opened: tongkat ali = BVS record of Chinese Journal of Natural Medicines 2017 systematic review abstract (11 of 150 articles included, 7 positive, 4 not; abstract gives no quality rating or participant count; video says "7 of 11 reported benefit for male sexual problems", not ED-specific); anxiety = MIMS news report of Int J Impot Res 2022 systematic review (median ED prevalence 20.0%, range 0-85%, high heterogeneity); young men = Psychology Today (S. H. Murray, 2019) citing Capogrosso J Sex Med 2013 (429 consecutive clinic men, 25% under 40).
 - Problems: PubMed/PMC/UroToday fetches refused (permission/provenance), News24 robots-blocked; used secondary pages, so numbers are second-hand. Beetroot skipped again (no human trial results found). Tongkat ali and anxiety figures come from abstracts/news summaries only. add_repo tool unavailable; repo already cloned.
 - ElevenLabs: 1,056 characters used this run; about 25,929 left of 37,387 (resets 2026-12-28). Queue depth about 9 posts per channel.
+
+## 2026-12-01 owner decisions
+- Long-form: 1 per week (Sundays, made in chat, not by the nightly run). Video #1 (long-ed-every-treatment) went public 2026-11-30 17:00 UTC; the thumbnail A/B test (A3 vs vidIQ AI thumbnail) is running in Studio, about 13 days left from 2026-12-01.
+- Story-hook test starts with the next nightly run: second video of each run uses a story hook (see OPERATIONS.md). First story Short will be the 13:00 slot on 2026-12-04 (queue is full to 2026-12-03 19:30).
+- Owner will upgrade ElevenLabs when closer to the limit. At current pace (3 Shorts/day, about 1,000 characters/day) about 25,900 characters last roughly 25 days; warn when under 6,000.
+- 2026-11-30 13:00 smoking-alcohol YouTube post failed (YouTube daily upload cap); IG/TikTok/X posted. Re-post on YouTube when a slot allows.
