@@ -4,12 +4,12 @@
   {
    "id": "stage2-beetroot-nitrates",
    "stage": 2,
-   "status": "todo",
+   "status": "skipped",
    "hook": "Can beetroot help erectile dysfunction?",
    "angle": "Dietary nitrates -> nitric oxide -> blood vessel widening. Honest: evidence is early/small.",
    "check": "Human trials of dietary nitrate/beetroot and erectile function; sample sizes; any positive vs null results",
    "mv": "flow",
-   "note": "2026-11-29: skipped, no human ED trial with results found (NCT04116060 has no posted results). Retry with a different source (e.g. a systematic review) or drop. 2026-12-01: skipped again (no human trial results found; search returned only links)."
+   "note": "no human trial results found in 4 runs"
   },
   {
    "id": "stage2-mediterranean-diet",
@@ -88,7 +88,7 @@
   {
    "id": "stage3-sensate-focus",
    "stage": 3,
-   "status": "todo",
+   "status": "queued",
    "hook": "The sex therapy trick for erectile dysfunction nobody talks about",
    "angle": "Sensate focus: removes performance pressure, step-by-step touch exercises with a partner.",
    "check": "What sensate focus is, evidence base, who uses it (sex therapy guidance, reviews)",
@@ -97,7 +97,7 @@
   {
    "id": "stage3-talk-partner",
    "stage": 3,
-   "status": "todo",
+   "status": "queued",
    "hook": "Why talking about erectile dysfunction matters more than the pills",
    "angle": "Silence feeds shame and distance; partner conversation script (3 simple steps).",
    "check": "Studies on partner communication and sexual function outcomes",
@@ -106,7 +106,7 @@
   {
    "id": "stage3-cbt",
    "stage": 3,
-   "status": "todo",
+   "status": "queued",
    "hook": "Can therapy treat erectile dysfunction?",
    "angle": "CBT / sex therapy trials, alone or with medication.",
    "check": "Trials or meta-analyses of psychological interventions for ED; effect sizes/percentages",

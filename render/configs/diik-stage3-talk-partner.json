@@ -1,0 +1,190 @@
+{
+ "name": "diik-stage3-talk-partner",
+ "duration": 28.43,
+ "audioDir": "diik-stage3-talk-partner",
+ "clips": [
+  {
+   "file": "hook.mp3",
+   "at": 0.2
+  },
+  {
+   "file": "mech.mp3",
+   "at": 6.25
+  },
+  {
+   "file": "stat.mp3",
+   "at": 9.98
+  },
+  {
+   "file": "action.mp3",
+   "at": 19.95
+  },
+  {
+   "file": "cta.mp3",
+   "at": 25.35
+  }
+ ],
+ "C": {
+  "ht": 600,
+  "h": [
+   [
+    "Midnight. Dan is awake,",
+    60,
+    "l",
+    0.1
+   ],
+   [
+    "afraid to tell her about",
+    60,
+    "l",
+    2.2
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    3.96
+   ],
+   [
+    "dysfunction",
+    132,
+    "y",
+    4.51
+   ],
+   [
+    "Fictional example",
+    50,
+    "s",
+    4.51,
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Silence feeds",
+    100,
+    "i",
+    0.1
+   ],
+   [
+    "shame",
+    100,
+    "l",
+    1.36
+   ],
+   [
+    "and distance.",
+    50,
+    "s",
+    2.12,
+    36
+   ]
+  ],
+  "mv": "bubbles",
+  "vd": 0.1,
+  "brk": 99,
+  "s": [
+   [
+    "Here's what",
+    64,
+    "l",
+    0.1
+   ],
+   [
+    "the research found:",
+    64,
+    "i",
+    1.11
+   ]
+  ],
+  "n": [
+   116
+  ],
+  "dec": 0,
+  "suf": "",
+  "nfs": 300,
+  "nd": 2.84,
+  "sa": [
+   [
+    "couples. Worse erections",
+    64,
+    "l",
+    3.87
+   ],
+   [
+    "linked to more avoiding",
+    64,
+    "i",
+    5.85
+   ],
+   [
+    "the subject.",
+    64,
+    "i",
+    6.75
+   ],
+   [
+    "One small study.",
+    64,
+    "l",
+    8.1
+   ]
+  ],
+  "foot": "Cross-sectional, 116 couples coping with prostate cancer. A link, not proof.",
+  "fd": 8.1,
+  "a": [
+   [
+    "Start the talk.",
+    100,
+    "i",
+    0.1
+   ]
+  ],
+  "p": [
+   [
+    "Calm moment",
+    0.1
+   ],
+   [
+    "Say how you feel",
+    1.8
+   ],
+   [
+    "Ask what they need",
+    3.41
+   ]
+  ],
+  "c": [
+   [
+    "Who could you",
+    100,
+    "i",
+    0.1
+   ],
+   [
+    "talk to first?",
+    100,
+    "i",
+    0.77
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    1.91,
+    50
+   ]
+  ],
+  "bd2": 1.91,
+  "fd2": 1.91,
+  "b": [
+   0,
+   6.05,
+   9.78,
+   19.75,
+   25.15,
+   28.43
+  ],
+  "stage": "Stage 3 of 6: mind and relationship"
+ }
+}
