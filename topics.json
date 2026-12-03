@@ -115,7 +115,7 @@
   {
    "id": "stage3-breathing",
    "stage": 3,
-   "status": "todo",
+   "status": "queued",
    "hook": "Slow breathing for erectile dysfunction anxiety",
    "angle": "Calms the stress response. Evidence is indirect: be honest.",
    "check": "Evidence on slow breathing and anxiety/arousal; any ED-specific studies",
@@ -124,7 +124,7 @@
   {
    "id": "stage4-blood-tests",
    "stage": 4,
-   "status": "todo",
+   "status": "queued",
    "hook": "Erectile dysfunction? Ask your doctor for these blood tests",
    "angle": "Glucose/HbA1c, cholesterol, testosterone (morning), etc.",
    "check": "Guideline lists (AUA/EAU/NICE) of recommended initial tests for ED",
@@ -133,7 +133,7 @@
   {
    "id": "stage4-low-testosterone",
    "stage": 4,
-   "status": "todo",
+   "status": "queued",
    "hook": "Low testosterone isn't the usual cause of erectile dysfunction",
    "angle": "Many men assume low T; it explains a minority. Test properly, morning sample, repeat.",
    "check": "Guideline thresholds (e.g. AUA ~300 ng/dL); how often low T accompanies ED",
