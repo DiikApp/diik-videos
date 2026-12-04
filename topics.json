@@ -142,7 +142,7 @@
   {
    "id": "stage4-diabetes",
    "stage": 4,
-   "status": "todo",
+   "status": "queued",
    "hook": "Erectile dysfunction can be the first sign of diabetes",
    "angle": "Nerve and vessel damage; ED is very common in men with diabetes.",
    "check": "Prevalence of ED in men with diabetes (meta-analysis); ED as early marker",
@@ -151,7 +151,7 @@
   {
    "id": "stage4-blood-pressure",
    "stage": 4,
-   "status": "todo",
+   "status": "queued",
    "hook": "Could your blood pressure tablets cause erectile dysfunction?",
    "angle": "Some can; high BP itself harms vessels; never stop meds without asking a doctor.",
    "check": "Which classes are linked/not linked; trial data; guidance",
@@ -160,7 +160,7 @@
   {
    "id": "stage4-sleep-apnea",
    "stage": 4,
-   "status": "todo",
+   "status": "queued",
    "hook": "Snoring and erectile dysfunction: the hidden link",
    "angle": "Sleep apnea is common in men with ED; treatment can help.",
    "check": "Prevalence/association of OSA and ED; CPAP trial outcomes",
