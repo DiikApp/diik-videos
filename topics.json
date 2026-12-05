@@ -169,7 +169,7 @@
   {
    "id": "stage5-pde5-how-they-work",
    "stage": 5,
-   "status": "todo",
+   "status": "queued",
    "hook": "Erectile dysfunction pills: what they actually do",
    "angle": "PDE5 inhibitors help blood flow but need arousal; no brand names; doctor must prescribe.",
    "check": "Mechanism; response rates in trials/guidelines; common side effects; nitrate danger",
@@ -178,7 +178,7 @@
   {
    "id": "stage5-why-pills-fail",
    "stage": 5,
-   "status": "todo",
+   "status": "queued",
    "hook": "Why erectile dysfunction pills sometimes don't work",
    "angle": "Timing, heavy meals/alcohol, no arousal, wrong cause, too few tries.",
    "check": "Studies on non-response reasons and re-trial success; guidance on taking them properly",
@@ -187,7 +187,7 @@
   {
    "id": "stage5-fake-pills",
    "stage": 5,
-   "status": "todo",
+   "status": "queued",
    "hook": "The danger of buying erectile dysfunction pills online",
    "angle": "Counterfeits are common; real risk. See a clinician or licensed pharmacy.",
    "check": "Regulator/WHO/Pfizer/MHRA data on counterfeit ED medicines",
