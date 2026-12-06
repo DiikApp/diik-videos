@@ -196,7 +196,7 @@
   {
    "id": "stage5-vacuum-device",
    "stage": 5,
-   "status": "todo",
+   "status": "queued",
    "hook": "A drug-free option for erectile dysfunction",
    "angle": "Vacuum erection devices: how they work, who uses them, satisfaction data.",
    "check": "Guideline summary and satisfaction/efficacy figures for vacuum devices",
@@ -205,7 +205,7 @@
   {
    "id": "stage5-shockwave",
    "stage": 5,
-   "status": "todo",
+   "status": "queued",
    "hook": "Shockwave therapy for erectile dysfunction: does it work?",
    "angle": "Low-intensity shockwave: promising small trials, mixed, not standard everywhere.",
    "check": "Meta-analyses of Li-ESWT; guideline position (EAU/AUA)",
@@ -214,7 +214,7 @@
   {
    "id": "stage5-trt",
    "stage": 5,
-   "status": "todo",
+   "status": "queued",
    "hook": "Testosterone replacement for erectile dysfunction: who is it for?",
    "angle": "Only for confirmed low testosterone with symptoms; monitoring needed.",
    "check": "Guideline criteria; trial findings on ED benefit; safety/monitoring",
