@@ -282,6 +282,60 @@
    "angle": "Stress hormones, sleep, anxiety; practical fixes.",
    "check": "Studies linking chronic stress with ED",
    "mv": "rings"
+  },
+  {
+   "id": "cross-myth-porn",
+   "stage": 1,
+   "status": "todo",
+   "hook": "Does porn cause erectile dysfunction in young men?",
+   "angle": "Contested; evidence mixed, observational. Honest framing.",
+   "check": "Systematic review of porn use and ED in young men; study design caveats",
+   "mv": "bars"
+  },
+  {
+   "id": "cross-ask-doctor-questions",
+   "stage": 1,
+   "status": "todo",
+   "hook": "5 questions to ask your doctor about erectile dysfunction",
+   "angle": "Practical prep for an appointment.",
+   "check": "Guideline statements on what a first ED consultation covers",
+   "mv": "flow"
+  },
+  {
+   "id": "cross-myth-age",
+   "stage": 1,
+   "status": "todo",
+   "hook": "Is erectile dysfunction just part of getting older?",
+   "angle": "Prevalence rises with age but it is not inevitable.",
+   "check": "Age-specific prevalence data; guideline wording",
+   "mv": "rings"
+  },
+  {
+   "id": "cross-partner-talk",
+   "stage": 1,
+   "status": "todo",
+   "hook": "How to tell your partner about erectile dysfunction",
+   "angle": "Communication and shared decision making.",
+   "check": "Studies of partner communication and ED outcomes",
+   "mv": "bars"
+  },
+  {
+   "id": "cross-heart-warning",
+   "stage": 1,
+   "status": "todo",
+   "hook": "Can erectile dysfunction be an early heart warning?",
+   "angle": "ED can precede cardiovascular events; observational.",
+   "check": "Meta-analysis of ED and cardiovascular events",
+   "mv": "flow"
+  },
+  {
+   "id": "cross-smoking-vaping",
+   "stage": 1,
+   "status": "todo",
+   "hook": "Does vaping count? Nicotine and erectile dysfunction",
+   "angle": "Nicotine and vessel function.",
+   "check": "Studies on e-cigarette/nicotine and ED",
+   "mv": "rings"
   }
  ]
 }
