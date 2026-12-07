@@ -223,7 +223,7 @@
   {
    "id": "stage5-injections",
    "stage": 5,
-   "status": "todo",
+   "status": "queued",
    "hook": "Injections for erectile dysfunction: the option nobody mentions",
    "angle": "Self-injection therapy works for many when pills fail; doctor-led.",
    "check": "Efficacy/discontinuation rates of intracavernosal therapy; alternatives (urethral)",
@@ -232,7 +232,7 @@
   {
    "id": "stage6-implants",
    "stage": 6,
-   "status": "todo",
+   "status": "queued",
    "hook": "Penile implants: the last resort for erectile dysfunction",
    "angle": "How they work in plain terms, who is a candidate, satisfaction, recovery. No graphic detail.",
    "check": "Satisfaction rates in studies/reviews; complication/infection rates; recovery times",
@@ -241,7 +241,7 @@
   {
    "id": "stage6-implant-candidates",
    "stage": 6,
-   "status": "todo",
+   "status": "queued",
    "hook": "Who is actually a candidate for an implant?",
    "angle": "After other options fail or are unsuitable; shared decision with urologist.",
    "check": "Guideline statements on candidacy and counselling",

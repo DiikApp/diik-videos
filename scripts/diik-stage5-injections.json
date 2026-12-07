@@ -1,0 +1,147 @@
+{
+ "name": "diik-stage5-injections",
+ "stageLabel": "Stage 5 of 6: medical treatments",
+ "narration": {
+  "hook": "Pills failed your erectile dysfunction? One option few men hear about.",
+  "mech": "A doctor teaches you a quick self-injection that boosts blood flow.",
+  "stat": "A systematic review: success varied from 54 to 100 percent, but up to 38 percent stopped early.",
+  "action": "Ask a urologist. Get trained properly. Report any pain.",
+  "cta": "Would you consider it? Tell me below."
+ },
+ "C": {
+  "ht": 660,
+  "h": [
+   [
+    "Pills failed your",
+    60,
+    "l",
+    "Pills failed"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "One option few men hear about.",
+    50,
+    "s",
+    "One option",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "A doctor-taught",
+    100,
+    "i",
+    "A doctor"
+   ],
+   [
+    "self-injection",
+    100,
+    "l",
+    "self-injection"
+   ],
+   [
+    "Quick, to boost blood flow.",
+    50,
+    "s",
+    "blood flow",
+    36
+   ]
+  ],
+  "mv": "bars",
+  "vd": "self-injection",
+  "s": [
+   [
+    "Systematic review:",
+    64,
+    "l",
+    "systematic review"
+   ],
+   [
+    "success 54 to 100%",
+    60,
+    "i",
+    "54 to 100"
+   ],
+   [
+    "but up to",
+    64,
+    "l",
+    "up to"
+   ]
+  ],
+  "n": [
+   38
+  ],
+  "dec": 0,
+  "suf": "%",
+  "nfs": 300,
+  "nd": "38 percent",
+  "sa": [
+   [
+    "stopped early",
+    64,
+    "l",
+    "stopped early"
+   ]
+  ],
+  "foot": "Systematic review of studies since 1990. Quality varies; most dropouts in months 3 to 6.",
+  "fd": "stopped early",
+  "a": [
+   [
+    "Before you start.",
+    100,
+    "i",
+    "Ask a urologist"
+   ]
+  ],
+  "p": [
+   [
+    "Ask a urologist",
+    "Ask a urologist"
+   ],
+   [
+    "Get trained",
+    "Get trained"
+   ],
+   [
+    "Report any pain",
+    "Report any pain"
+   ]
+  ],
+  "c": [
+   [
+    "Would you",
+    100,
+    "i",
+    "Would you"
+   ],
+   [
+    "consider it?",
+    100,
+    "i",
+    "consider it"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "brk": 99,
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}

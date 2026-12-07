@@ -1,0 +1,167 @@
+{
+ "name": "diik-stage6-implant-candidates",
+ "duration": 25.48,
+ "audioDir": "diik-stage6-implant-candidates",
+ "clips": [
+  {
+   "file": "hook.mp3",
+   "at": 0.2
+  },
+  {
+   "file": "mech.mp3",
+   "at": 4.89
+  },
+  {
+   "file": "stat.mp3",
+   "at": 9.27
+  },
+  {
+   "file": "action.mp3",
+   "at": 17.08
+  },
+  {
+   "file": "cta.mp3",
+   "at": 22.74
+  }
+ ],
+ "C": {
+  "ht": 660,
+  "h": [
+   [
+    "Who gets an implant for",
+    60,
+    "l",
+    0.1
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    1.45
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    1.96
+   ],
+   [
+    "It's not for everyone.",
+    50,
+    "s",
+    3.16,
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Usually offered",
+    100,
+    "i",
+    0.35
+   ],
+   [
+    "after gentler",
+    100,
+    "l",
+    1.48
+   ],
+   [
+    "Gentler options come first.",
+    50,
+    "s",
+    2.82,
+    36
+   ]
+  ],
+  "mv": "flow",
+  "vd": 1.48,
+  "s": [
+   [
+    "Surgery has risks.",
+    64,
+    "l",
+    0.1
+   ],
+   [
+    "Infection rate, 2024 review:",
+    60,
+    "i",
+    2.27
+   ]
+  ],
+  "n": [
+   1,
+   8
+  ],
+  "dec": 0,
+  "suf": "%",
+  "nfs": 190,
+  "nd": 5.49,
+  "sa": [
+   [
+    "depending on the study",
+    64,
+    "l",
+    6.38
+   ]
+  ],
+  "foot": "Narrative review of 76 publications. Rates vary by study; follow-up 1 month to over 11 years.",
+  "fd": 6.38,
+  "a": [
+   [
+    "Before you decide.",
+    100,
+    "i",
+    0.1
+   ]
+  ],
+  "p": [
+   [
+    "Ask about risks",
+    0.1
+   ],
+   [
+    "Involve partner",
+    2.28
+   ],
+   [
+    "Get counselling",
+    3.72
+   ]
+  ],
+  "c": [
+   [
+    "What would",
+    100,
+    "i",
+    0.1
+   ],
+   [
+    "you want to know?",
+    100,
+    "i",
+    0.96
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    1.7,
+    50
+   ]
+  ],
+  "brk": 99,
+  "bd2": 1.7,
+  "fd2": 1.7,
+  "b": [
+   0,
+   4.69,
+   9.07,
+   16.88,
+   22.54,
+   25.48
+  ],
+  "stage": "Stage 6 of 6: final options"
+ }
+}

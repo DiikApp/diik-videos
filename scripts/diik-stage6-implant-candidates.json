@@ -1,0 +1,142 @@
+{
+ "name": "diik-stage6-implant-candidates",
+ "stageLabel": "Stage 6 of 6: final options",
+ "narration": {
+  "hook": "Who gets an implant for erectile dysfunction? Not everyone.",
+  "mech": "It's usually offered when less invasive treatments haven't worked.",
+  "stat": "Surgery has risks. In a 2024 review, infection rates ran from about one to eight percent.",
+  "action": "Ask about risks. Talk it through with your partner. Get counselling first.",
+  "cta": "What would you want to know? Tell me below."
+ },
+ "C": {
+  "ht": 660,
+  "h": [
+   [
+    "Who gets an implant for",
+    60,
+    "l",
+    "Who gets"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "It's not for everyone.",
+    50,
+    "s",
+    "Not everyone",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Usually offered",
+    100,
+    "i",
+    "usually offered"
+   ],
+   [
+    "after gentler",
+    100,
+    "l",
+    "less invasive"
+   ],
+   [
+    "Gentler options come first.",
+    50,
+    "s",
+    "haven't worked",
+    36
+   ]
+  ],
+  "mv": "flow",
+  "vd": "less invasive",
+  "s": [
+   [
+    "Surgery has risks.",
+    64,
+    "l",
+    "Surgery has risks"
+   ],
+   [
+    "Infection rate, 2024 review:",
+    60,
+    "i",
+    "2024 review"
+   ]
+  ],
+  "n": [
+   1,
+   8
+  ],
+  "dec": 0,
+  "suf": "%",
+  "nfs": 190,
+  "nd": "one to eight",
+  "sa": [
+   [
+    "depending on the study",
+    64,
+    "l",
+    "percent"
+   ]
+  ],
+  "foot": "Narrative review of 76 publications. Rates vary by study; follow-up 1 month to over 11 years.",
+  "fd": "percent",
+  "a": [
+   [
+    "Before you decide.",
+    100,
+    "i",
+    "Ask about risks"
+   ]
+  ],
+  "p": [
+   [
+    "Ask about risks",
+    "Ask about risks"
+   ],
+   [
+    "Involve partner",
+    "with your partner"
+   ],
+   [
+    "Get counselling",
+    "Get counselling"
+   ]
+  ],
+  "c": [
+   [
+    "What would",
+    100,
+    "i",
+    "What would"
+   ],
+   [
+    "you want to know?",
+    100,
+    "i",
+    "to know"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "brk": 99,
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}

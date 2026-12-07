@@ -1,0 +1,147 @@
+{
+ "name": "diik-stage6-implants",
+ "stageLabel": "Stage 6 of 6: final options",
+ "narration": {
+  "hook": "At 11 pm, Tom reads about an implant for erectile dysfunction. Is it the last resort?",
+  "mech": "Surgery places a device so a man can choose when.",
+  "stat": "Here's what the research found. In a 2024 review, satisfaction with newer models was 75 percent or higher.",
+  "action": "Talk to a urologist. Ask about risks. Compare other options.",
+  "cta": "Is it a last resort? Tell me below."
+ },
+ "C": {
+  "ht": 600,
+  "h": [
+   [
+    "Tom reads about an implant for",
+    60,
+    "l",
+    "Tom"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "Fictional example",
+    50,
+    "s",
+    "last resort",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Surgery places",
+    100,
+    "i",
+    "Surgery"
+   ],
+   [
+    "a device",
+    100,
+    "l",
+    "a device"
+   ],
+   [
+    "He chooses when.",
+    50,
+    "s",
+    "choose when",
+    36
+   ]
+  ],
+  "mv": "bars",
+  "vd": "a device",
+  "s": [
+   [
+    "Here's what",
+    64,
+    "l",
+    "Here's what"
+   ],
+   [
+    "the research found.",
+    60,
+    "i",
+    "research found"
+   ],
+   [
+    "2024 review, newer models:",
+    60,
+    "i",
+    "2024 review"
+   ]
+  ],
+  "n": [
+   75
+  ],
+  "dec": 0,
+  "suf": "%",
+  "nfs": 300,
+  "nd": "75 percent",
+  "sa": [
+   [
+    "or higher satisfaction",
+    64,
+    "l",
+    "or higher"
+   ]
+  ],
+  "foot": "2024 narrative review of 76 publications. Satisfaction was measured differently across studies.",
+  "fd": "or higher",
+  "a": [
+   [
+    "Before surgery.",
+    100,
+    "i",
+    "Talk to a urologist"
+   ]
+  ],
+  "p": [
+   [
+    "See a urologist",
+    "Talk to a urologist"
+   ],
+   [
+    "Ask about risks",
+    "Ask about risks"
+   ],
+   [
+    "Compare options",
+    "Compare other options"
+   ]
+  ],
+  "c": [
+   [
+    "Is it a",
+    100,
+    "i",
+    "Is it a"
+   ],
+   [
+    "last resort?",
+    100,
+    "i",
+    "last resort"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "brk": 99,
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}
