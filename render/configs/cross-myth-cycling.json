@@ -1,0 +1,178 @@
+{
+ "name": "cross-myth-cycling",
+ "duration": 30.49,
+ "audioDir": "cross-myth-cycling",
+ "clips": [
+  {
+   "file": "hook.mp3",
+   "at": 0.2
+  },
+  {
+   "file": "mech.mp3",
+   "at": 5.68
+  },
+  {
+   "file": "stat.mp3",
+   "at": 10.45
+  },
+  {
+   "file": "action.mp3",
+   "at": 21.86
+  },
+  {
+   "file": "cta.mp3",
+   "at": 27.18
+  }
+ ],
+ "C": {
+  "ht": 660,
+  "h": [
+   [
+    "Does cycling cause",
+    84,
+    "i",
+    0.1
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    1.21
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    1.75
+   ],
+   [
+    "Cyclists can relax a little.",
+    60,
+    "l",
+    3,
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Saddle pressure",
+    100,
+    "i",
+    0.81
+   ],
+   [
+    "on nerves",
+    100,
+    "l",
+    2.39
+   ],
+   [
+    "Long hours press where vessels run.",
+    50,
+    "s",
+    3.12,
+    36
+   ]
+  ],
+  "mv": "flow",
+  "vd": 0.81,
+  "brk": 99,
+  "s": [
+   [
+    "2,774 cyclists surveyed:",
+    64,
+    "l",
+    1.21
+   ],
+   [
+    "erections matched",
+    64,
+    "i",
+    2.57
+   ],
+   [
+    "swimmers and runners.",
+    64,
+    "i",
+    3.92
+   ]
+  ],
+  "n": [
+   20
+  ],
+  "dec": 0,
+  "suf": "%",
+  "nfs": 300,
+  "nd": 7.24,
+  "sa": [
+   [
+    "or more time standing",
+    60,
+    "l",
+    9.42
+   ],
+   [
+    "meant less numbness",
+    60,
+    "l",
+    9.42
+   ]
+  ],
+  "foot": "Cross-sectional survey, J Urol 2018. A snapshot, not proof.",
+  "fd": 9.42,
+  "a": [
+   [
+    "Ride smarter.",
+    100,
+    "i",
+    0.1
+   ]
+  ],
+  "p": [
+   [
+    "Stand up often",
+    0.1
+   ],
+   [
+    "Raise handlebars",
+    1.55
+   ],
+   [
+    "Ease off if numb",
+    3.46
+   ]
+  ],
+  "c": [
+   [
+    "Miles a week",
+    100,
+    "i",
+    0.1
+   ],
+   [
+    "on the bike?",
+    100,
+    "i",
+    1.15
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    2.17,
+    50
+   ]
+  ],
+  "bd2": 2.17,
+  "fd2": 2.17,
+  "b": [
+   0,
+   5.48,
+   10.25,
+   21.66,
+   26.98,
+   30.49
+  ],
+  "stage": "Stage 1 of 6: discreet, evidence-led guidance"
+ }
+}

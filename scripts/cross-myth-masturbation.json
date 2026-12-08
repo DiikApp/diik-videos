@@ -1,0 +1,153 @@
+{
+ "name": "cross-myth-masturbation",
+ "stageLabel": "Stage 3 of 6: mind and relationship",
+ "narration": {
+  "hook": "Scrolling at midnight, Sam reads that masturbation causes erectile dysfunction. Is it true?",
+  "mech": "Worry and guilt can weigh on you more than the habit.",
+  "stat": "Here's what the research found. In 3586 men, porn use wasn't linked to erection scores, and masturbation only weakly.",
+  "action": "Drop the guilt. Ease the worry. Talk to your doctor.",
+  "cta": "Where did you first hear this myth? Tell me below."
+ },
+ "C": {
+  "ht": 600,
+  "h": [
+   [
+    "Sam reads a claim about",
+    60,
+    "l",
+    "Sam reads"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "Fictional example",
+    50,
+    "s",
+    "Is it true",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Worry and guilt",
+    100,
+    "i",
+    "Worry and guilt"
+   ],
+   [
+    "weigh more",
+    100,
+    "l",
+    "weigh on you"
+   ],
+   [
+    "Often more than the habit itself.",
+    50,
+    "s",
+    "than the habit",
+    36
+   ]
+  ],
+  "mv": "rings",
+  "vd": "Worry and guilt",
+  "brk": 99,
+  "s": [
+   [
+    "Here's what",
+    64,
+    "l",
+    "Here's what"
+   ],
+   [
+    "the research found.",
+    60,
+    "i",
+    "research found"
+   ],
+   [
+    "A study of",
+    60,
+    "i",
+    "In 3586"
+   ]
+  ],
+  "n": [
+   3586
+  ],
+  "dec": 0,
+  "suf": "",
+  "nfs": 220,
+  "nd": "3586 men",
+  "sa": [
+   [
+    "men: porn use not linked",
+    60,
+    "l",
+    "porn use"
+   ],
+   [
+    "masturbation only weakly",
+    60,
+    "l",
+    "only weakly"
+   ]
+  ],
+  "foot": "Survey analysis of 3,586 men (Int J Impot Res, 2023). A link check, not proof.",
+  "fd": "only weakly",
+  "a": [
+   [
+    "Be kind to you.",
+    100,
+    "i",
+    "Drop the guilt"
+   ]
+  ],
+  "p": [
+   [
+    "Drop the guilt",
+    "Drop the guilt"
+   ],
+   [
+    "Ease the worry",
+    "Ease the worry"
+   ],
+   [
+    "See your doctor",
+    "Talk to your doctor"
+   ]
+  ],
+  "c": [
+   [
+    "Where did you",
+    100,
+    "i",
+    "Where did"
+   ],
+   [
+    "hear this myth?",
+    100,
+    "i",
+    "this myth"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "name": "cross-how-common",
+ "stageLabel": "Stage 1 of 6: discreet, evidence-led guidance",
+ "narration": {
+  "hook": "How common is erectile dysfunction, really? It's not just older men.",
+  "mech": "Erections depend on blood flow, nerves and mood, at any age.",
+  "stat": "In one Milan clinic, 26 percent of 439 men newly seeking help for ED were 40 or younger.",
+  "action": "Don't wait it out. Check your heart health. Talk to your doctor.",
+  "cta": "Did you think ED was only for older men? Tell me below."
+ },
+ "C": {
+  "ht": 660,
+  "h": [
+   [
+    "How common is",
+    84,
+    "i",
+    "How common"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "It's not just older men.",
+    60,
+    "l",
+    "not just",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Blood flow,",
+    100,
+    "i",
+    "blood flow"
+   ],
+   [
+    "nerves, mood",
+    100,
+    "l",
+    "nerves"
+   ],
+   [
+    "It matters at any age.",
+    50,
+    "s",
+    "any age",
+    36
+   ]
+  ],
+  "mv": "bars",
+  "vd": "blood flow",
+  "brk": 99,
+  "s": [
+   [
+    "One Milan clinic:",
+    64,
+    "l",
+    "Milan clinic"
+   ],
+   [
+    "of 439 men newly",
+    64,
+    "i",
+    "439 men"
+   ],
+   [
+    "seeking help for ED,",
+    64,
+    "i",
+    "seeking help"
+   ]
+  ],
+  "n": [
+   26
+  ],
+  "dec": 0,
+  "suf": "%",
+  "nfs": 300,
+  "nd": "26 percent",
+  "sa": [
+   [
+    "were 40 or younger",
+    64,
+    "l",
+    "40 or younger"
+   ]
+  ],
+  "foot": "Single-clinic study of 439 men (Milan, 2013). One clinic, not the whole population.",
+  "fd": "40 or younger",
+  "a": [
+   [
+    "Don't wait.",
+    100,
+    "i",
+    "Don't wait"
+   ]
+  ],
+  "p": [
+   [
+    "Don't wait it out",
+    "wait it out"
+   ],
+   [
+    "Check your heart",
+    "heart health"
+   ],
+   [
+    "See your doctor",
+    "Talk to your doctor"
+   ]
+  ],
+  "c": [
+   [
+    "ED only for",
+    100,
+    "i",
+    "Did you think"
+   ],
+   [
+    "older men?",
+    100,
+    "i",
+    "older men"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}

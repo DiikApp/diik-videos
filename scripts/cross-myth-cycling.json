@@ -1,0 +1,153 @@
+{
+ "name": "cross-myth-cycling",
+ "stageLabel": "Stage 1 of 6: discreet, evidence-led guidance",
+ "narration": {
+  "hook": "Does cycling cause erectile dysfunction? Cyclists can relax a little.",
+  "mech": "Long hours on a saddle press where nerves and vessels run.",
+  "stat": "In a survey of 2774 cyclists, erections matched swimmers and runners. Standing over 20 percent of the time meant less numbness.",
+  "action": "Stand up often. Raise your handlebars. Ease off if numb.",
+  "cta": "How many miles do you ride a week? Tell me below."
+ },
+ "C": {
+  "ht": 660,
+  "h": [
+   [
+    "Does cycling cause",
+    84,
+    "i",
+    "Does cycling"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "Cyclists can relax a little.",
+    60,
+    "l",
+    "Cyclists can",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Saddle pressure",
+    100,
+    "i",
+    "on a saddle"
+   ],
+   [
+    "on nerves",
+    100,
+    "l",
+    "nerves"
+   ],
+   [
+    "Long hours press where vessels run.",
+    50,
+    "s",
+    "vessels run",
+    36
+   ]
+  ],
+  "mv": "flow",
+  "vd": "on a saddle",
+  "brk": 99,
+  "s": [
+   [
+    "2,774 cyclists surveyed:",
+    64,
+    "l",
+    "2774 cyclists"
+   ],
+   [
+    "erections matched",
+    64,
+    "i",
+    "erections matched"
+   ],
+   [
+    "swimmers and runners.",
+    64,
+    "i",
+    "swimmers"
+   ]
+  ],
+  "n": [
+   20
+  ],
+  "dec": 0,
+  "suf": "%",
+  "nfs": 300,
+  "nd": "20 percent",
+  "sa": [
+   [
+    "or more time standing",
+    60,
+    "l",
+    "less numbness"
+   ],
+   [
+    "meant less numbness",
+    60,
+    "l",
+    "less numbness"
+   ]
+  ],
+  "foot": "Cross-sectional survey, J Urol 2018. A snapshot, not proof.",
+  "fd": "less numbness",
+  "a": [
+   [
+    "Ride smarter.",
+    100,
+    "i",
+    "Stand up often"
+   ]
+  ],
+  "p": [
+   [
+    "Stand up often",
+    "Stand up often"
+   ],
+   [
+    "Raise handlebars",
+    "Raise your handlebars"
+   ],
+   [
+    "Ease off if numb",
+    "Ease off if numb"
+   ]
+  ],
+  "c": [
+   [
+    "Miles a week",
+    100,
+    "i",
+    "How many miles"
+   ],
+   [
+    "on the bike?",
+    100,
+    "i",
+    "ride a week"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}
