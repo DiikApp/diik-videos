@@ -250,7 +250,7 @@
   {
    "id": "cross-how-common",
    "stage": 1,
-   "status": "todo",
+   "status": "queued",
    "hook": "How common is erectile dysfunction really?",
    "angle": "Far more common than men admit; rises with age but not only older men.",
    "check": "Massachusetts Male Aging Study or recent prevalence meta-analysis",
@@ -259,7 +259,7 @@
   {
    "id": "cross-myth-masturbation",
    "stage": 3,
-   "status": "todo",
+   "status": "queued",
    "hook": "Does masturbation cause erectile dysfunction?",
    "angle": "Myth-busting: no evidence it causes ED in itself; context and anxiety matter. Keep tasteful, non-explicit.",
    "check": "Reviews on masturbation and erectile function; 'porn-induced ED' evidence quality",
@@ -268,7 +268,7 @@
   {
    "id": "cross-myth-cycling",
    "stage": 2,
-   "status": "todo",
+   "status": "queued",
    "hook": "Does cycling cause erectile dysfunction?",
    "angle": "Saddle pressure; evidence mixed; fit and seat matter.",
    "check": "Studies on cycling and ED/perineal numbness; seat design findings",
