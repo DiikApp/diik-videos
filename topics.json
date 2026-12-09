@@ -277,7 +277,7 @@
   {
    "id": "cross-stress-cortisol",
    "stage": 1,
-   "status": "todo",
+   "status": "queued",
    "hook": "Stress and erectile dysfunction: what's the link?",
    "angle": "Stress hormones, sleep, anxiety; practical fixes.",
    "check": "Studies linking chronic stress with ED",
@@ -286,7 +286,7 @@
   {
    "id": "cross-myth-porn",
    "stage": 1,
-   "status": "todo",
+   "status": "queued",
    "hook": "Does porn cause erectile dysfunction in young men?",
    "angle": "Contested; evidence mixed, observational. Honest framing.",
    "check": "Systematic review of porn use and ED in young men; study design caveats",
@@ -295,7 +295,7 @@
   {
    "id": "cross-ask-doctor-questions",
    "stage": 1,
-   "status": "todo",
+   "status": "queued",
    "hook": "5 questions to ask your doctor about erectile dysfunction",
    "angle": "Practical prep for an appointment.",
    "check": "Guideline statements on what a first ED consultation covers",
@@ -336,6 +336,60 @@
    "angle": "Nicotine and vessel function.",
    "check": "Studies on e-cigarette/nicotine and ED",
    "mv": "rings"
+  },
+  {
+   "id": "cross-exercise-type",
+   "stage": 1,
+   "status": "todo",
+   "hook": "Which exercise helps erectile dysfunction most?",
+   "angle": "Aerobic vs strength; how much and how often.",
+   "check": "Meta-analysis of exercise interventions and IIEF scores",
+   "mv": "bars"
+  },
+  {
+   "id": "cross-pelvic-floor",
+   "stage": 1,
+   "status": "todo",
+   "hook": "Can pelvic floor exercises help erectile dysfunction?",
+   "angle": "What the trials found; how to start safely.",
+   "check": "RCTs of pelvic floor muscle training for ED",
+   "mv": "rings"
+  },
+  {
+   "id": "cross-mediterranean-diet",
+   "stage": 2,
+   "status": "todo",
+   "hook": "Can a Mediterranean diet help erectile dysfunction?",
+   "angle": "Diet patterns rather than single foods.",
+   "check": "Studies/trials of Mediterranean diet and erectile function",
+   "mv": "bubbles"
+  },
+  {
+   "id": "cross-performance-anxiety",
+   "stage": 3,
+   "status": "todo",
+   "hook": "Is performance anxiety behind your erectile dysfunction?",
+   "angle": "The worry loop; practical ways to break it.",
+   "check": "Studies on performance anxiety and ED; psychological treatment evidence",
+   "mv": "rings"
+  },
+  {
+   "id": "cross-depression-link",
+   "stage": 3,
+   "status": "todo",
+   "hook": "Depression and erectile dysfunction: a two-way street?",
+   "angle": "Two-way link; never stop medication without a doctor.",
+   "check": "Meta-analysis of depression and ED (bidirectional association)",
+   "mv": "flow"
+  },
+  {
+   "id": "cross-morning-erections",
+   "stage": 4,
+   "status": "todo",
+   "hook": "No morning erections: is it erectile dysfunction?",
+   "angle": "What nocturnal erections can and cannot tell you.",
+   "check": "Guideline/review statements on nocturnal erections in ED assessment",
+   "mv": "flow"
   }
  ]
 }
