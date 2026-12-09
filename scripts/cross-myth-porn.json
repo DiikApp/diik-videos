@@ -1,0 +1,166 @@
+{
+ "name": "cross-myth-porn",
+ "stageLabel": "Stage 3 of 6: mind and relationship",
+ "narration": {
+  "hook": "Scrolling after midnight, Dan, twenty-six, wonders if porn gave him erectile dysfunction. Did it?",
+  "mech": "Researchers still argue about cause and effect.",
+  "stat": "Here's what the research found. In 2067 young men, ED was 34.5 percent with the most problematic porn use, 12.9 with the least.",
+  "action": "Notice the habit. Ease the pressure. Ask your doctor.",
+  "cta": "Do you think porn plays a part? Tell me below."
+ },
+ "C": {
+  "ht": 600,
+  "h": [
+   [
+    "Dan wonders about",
+    60,
+    "l",
+    "Dan"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "Fictional example",
+    50,
+    "s",
+    "Did it",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Cause or link?",
+    100,
+    "i",
+    "Researchers"
+   ],
+   [
+    "Still debated.",
+    100,
+    "l",
+    "still argue"
+   ],
+   [
+    "Cause and effect is unproven.",
+    50,
+    "s",
+    "cause and effect",
+    36
+   ]
+  ],
+  "mv": "bars",
+  "vd": "Researchers",
+  "brk": 99,
+  "s": [
+   [
+    "Here's what",
+    64,
+    "l",
+    "Here's what"
+   ],
+   [
+    "the research found.",
+    60,
+    "i",
+    "research found"
+   ],
+   [
+    "2,067 men aged 18 to 35:",
+    60,
+    "i",
+    "In 2067"
+   ]
+  ],
+  "n": [
+   34.5
+  ],
+  "dec": 1,
+  "suf": "%",
+  "nfs": 240,
+  "nd": "34.5 percent",
+  "sa": [
+   [
+    "had ED with the most",
+    60,
+    "l",
+    "with the most"
+   ],
+   [
+    "problematic porn use",
+    60,
+    "l",
+    "problematic porn"
+   ]
+  ],
+  "sb": [
+   [
+    "Least problematic use",
+    0.374,
+    "l"
+   ],
+   [
+    "Most problematic use",
+    1,
+    "y"
+   ]
+  ],
+  "bd": "12.9",
+  "foot": "Online survey of 2,067 men (JMIR 2021). A link, not proof; viewing time alone wasn't linked.",
+  "fd": "12.9",
+  "a": [
+   [
+    "Go easy on you.",
+    100,
+    "i",
+    "Notice the habit"
+   ]
+  ],
+  "p": [
+   [
+    "Notice the habit",
+    "Notice the habit"
+   ],
+   [
+    "Ease the pressure",
+    "Ease the pressure"
+   ],
+   [
+    "Ask your doctor",
+    "Ask your doctor"
+   ]
+  ],
+  "c": [
+   [
+    "Does porn",
+    100,
+    "i",
+    "Do you think"
+   ],
+   [
+    "play a part?",
+    100,
+    "i",
+    "plays a part"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "name": "cross-stress-cortisol",
+ "stageLabel": "Stage 3 of 6: mind and relationship",
+ "narration": {
+  "hook": "Is stress feeding your erectile dysfunction? One new study is hard to ignore.",
+  "mech": "Stress hormones like cortisol can work against arousal.",
+  "stat": "In 826 working men aged 22 to 40, the most stressed had ten times the odds of ED. One study: a link, not proof.",
+  "action": "Protect your sleep. Move every day. Talk it through.",
+  "cta": "What stresses you most right now? Tell me below."
+ },
+ "C": {
+  "ht": 660,
+  "h": [
+   [
+    "Is stress feeding your",
+    60,
+    "l",
+    "Is stress"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "One study is hard to ignore.",
+    50,
+    "s",
+    "hard to ignore",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Stress hormones",
+    100,
+    "i",
+    "Stress hormones"
+   ],
+   [
+    "like cortisol",
+    100,
+    "l",
+    "like cortisol"
+   ],
+   [
+    "Can work against arousal.",
+    50,
+    "s",
+    "work against",
+    36
+   ]
+  ],
+  "mv": "rings",
+  "vd": "Stress hormones",
+  "brk": 99,
+  "s": [
+   [
+    "826 working men",
+    64,
+    "l",
+    "In 826"
+   ],
+   [
+    "aged 22 to 40:",
+    64,
+    "i",
+    "aged 22"
+   ],
+   [
+    "the most stressed had",
+    64,
+    "i",
+    "most stressed"
+   ]
+  ],
+  "n": [
+   10
+  ],
+  "dec": 0,
+  "suf": "x",
+  "nfs": 300,
+  "nd": "ten times",
+  "sa": [
+   [
+    "the odds of ED",
+    64,
+    "l",
+    "odds of ED"
+   ]
+  ],
+  "foot": "Int J Clin Pract 2026, 826 men (press release; design not stated). A link, not proof.",
+  "fd": "a link",
+  "a": [
+   [
+    "Lower the load.",
+    100,
+    "i",
+    "Protect your sleep"
+   ]
+  ],
+  "p": [
+   [
+    "Protect sleep",
+    "Protect your sleep"
+   ],
+   [
+    "Move daily",
+    "Move every day"
+   ],
+   [
+    "Talk it through",
+    "Talk it through"
+   ]
+  ],
+  "c": [
+   [
+    "What stresses",
+    100,
+    "i",
+    "What stresses"
+   ],
+   [
+    "you most?",
+    100,
+    "i",
+    "you most"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}

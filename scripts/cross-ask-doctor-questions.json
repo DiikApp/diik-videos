@@ -1,0 +1,153 @@
+{
+ "name": "cross-ask-doctor-questions",
+ "stageLabel": "Stage 4 of 6: get tested properly",
+ "narration": {
+  "hook": "Seeing a doctor about erectile dysfunction? Bring these questions.",
+  "mech": "A good check looks at your whole health, including your heart.",
+  "stat": "A US family medicine review says lab tests are usually just four: blood sugar, cholesterol, thyroid and morning testosterone.",
+  "action": "Ask: what's causing it? Which tests? What are my options?",
+  "cta": "What would you ask your doctor first? Tell me below."
+ },
+ "C": {
+  "ht": 660,
+  "h": [
+   [
+    "Seeing a doctor about",
+    60,
+    "l",
+    "Seeing a doctor"
+   ],
+   [
+    "erectile",
+    132,
+    "y",
+    "erectile"
+   ],
+   [
+    "dysfunction?",
+    132,
+    "y",
+    "dysfunction"
+   ],
+   [
+    "Bring these questions.",
+    64,
+    "i",
+    "Bring these",
+    44
+   ]
+  ],
+  "m": [
+   [
+    "Whole health,",
+    100,
+    "i",
+    "whole health"
+   ],
+   [
+    "heart included",
+    100,
+    "l",
+    "your heart"
+   ],
+   [
+    "Heart risk checks are advised.",
+    50,
+    "s",
+    "including your heart",
+    36
+   ]
+  ],
+  "mv": "flow",
+  "vd": "A good check",
+  "brk": 99,
+  "s": [
+   [
+    "US family medicine",
+    64,
+    "l",
+    "A US family"
+   ],
+   [
+    "review: lab tests",
+    64,
+    "i",
+    "lab tests"
+   ],
+   [
+    "are usually just",
+    64,
+    "i",
+    "usually just"
+   ]
+  ],
+  "n": [
+   4
+  ],
+  "dec": 0,
+  "suf": "",
+  "nfs": 300,
+  "nd": "just four",
+  "sa": [
+   [
+    "sugar, cholesterol,",
+    60,
+    "l",
+    "blood sugar"
+   ],
+   [
+    "thyroid, testosterone",
+    60,
+    "l",
+    "thyroid"
+   ]
+  ],
+  "foot": "Am Fam Physician review, 2010. Expert-consensus grade; your doctor may test differently.",
+  "fd": "morning testosterone",
+  "a": [
+   [
+    "Ask these 3.",
+    100,
+    "i",
+    "Ask:"
+   ]
+  ],
+  "p": [
+   [
+    "What's the cause?",
+    "what's causing it"
+   ],
+   [
+    "Which tests?",
+    "Which tests"
+   ],
+   [
+    "My options?",
+    "What are my options"
+   ]
+  ],
+  "c": [
+   [
+    "What would you",
+    100,
+    "i",
+    "What would"
+   ],
+   [
+    "ask first?",
+    100,
+    "i",
+    "ask your doctor"
+   ],
+   [
+    "Tell me below.",
+    76,
+    "l",
+    "Tell me",
+    50
+   ]
+  ],
+  "bd2": "Tell me",
+  "fd2": "Tell me"
+ }
+}
